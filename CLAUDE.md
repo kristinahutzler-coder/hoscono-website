@@ -13,11 +13,13 @@ Plain HTML and CSS, no build step, no framework. Open `index.html` in a browser 
 | `ai-training.html` | AI Training |
 | `about.html` | About Kristina |
 | `book-a-scan.html` | Book a Scan (replaces the old Contact page; there is no Contact item in the menu) |
+| `privacy.html` | Privacy statement (linked from every footer) |
+| `fonts/` | Self-hosted DM Sans and EB Garamond (woff2). No Google Fonts requests. |
 | `css/site.css` | Brand tokens, base styles, focus states, phone tweaks |
 | `images/` | All photos, already cropped and compressed |
 
 Menu on every page: The Decision Engine · The Scan · AI Training · About · [Book a Scan] button.
-The header and footer are repeated in each file. If you change one, change all six.
+The header and footer are repeated in each file. If you change one, change all seven.
 
 Most styling is inline, exported 1:1 from the design canvas. When refactoring into classes, keep the
 look identical. Do not introduce a framework unless asked.
@@ -55,12 +57,14 @@ Do not replace this file with an uncropped version, and do not change the crop o
 - [x] KvK number in the footer of every page: 98432362.
 - [x] Prices (excl. VAT, based on a € 1,400 day rate): Scan from € 3,950; Build typically € 7,500 to € 17,500; Decision Engine from € 1,450 per month; inspiration session € 1,100; workshop half day € 2,250, full day € 3,750. Scan lead time: 3 to 4 weeks.
 - [ ] Decision Engine: `[SYSTEMS LIST TBD]` (which PMS, POS and accounting packages are supported).
-- [ ] AI Training: `[DURATION TBD]`, `[GROUP SIZE TBD]`, `[NUMBER OF SESSIONS TBD]`, `[FOLLOW UP SESSION TBD]`.
+- [x] AI Training: kept general on purpose (no fixed duration, group size or session count on the site). Do not add these placeholders back.
 - [ ] Home: `[BENCHMARK SOURCE TBD]` (market comparison data source) and the breakfast photo in the closing section (`[PHOTO TBD]`).
 - [ ] About: holiday park card `[CLIENT NAME OR DESCRIPTION TBD]`.
 - [x] Client names (About, Home): client permission confirmed by Kristina (November 2026).
+- [x] Email address stays kristina@hoscono.com for now (decision November 2026).
 - [ ] AI Act text on `ai-training.html` follows Article 4 as amended by the Digital Omnibus (2026). Check against the Official Journal before launch.
-- [ ] Add favicon, Open Graph tags and a privacy statement page (needed once the form collects personal data, GDPR).
+- [x] Privacy statement: `privacy.html` (controller Hoscono B.V., KvK 98432362), linked in every footer and under the form. Update it when processors change.
+- [ ] Add favicon and Open Graph tags.
 - [ ] Several atmosphere photos (lounge, kitchen, restaurant, AI training) look AI generated. Check their source and licence, and never present them as real clients.
 
 Find all placeholders with: `grep -n "TBD" *.html`
