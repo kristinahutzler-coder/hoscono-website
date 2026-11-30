@@ -5,18 +5,20 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>The Decision Engine | HOSCONO Insights</title>
 <meta name="description" content="A monthly curated report for hotels and restaurants, automated where it can be and always signed off by a person.">
+<script>document.documentElement.classList.add("js");</script>
 <link rel="preload" href="fonts/dmsans-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/site.css">
 </head>
 <body>
 <div style="background: #F3EEE4; color: #00291B; font-family: 'DM Sans', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 17px; line-height: 1.55">
 <header style="border-bottom: 1px solid rgba(0,41,27,0.18)">
-<nav aria-label="Main" style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<nav aria-label="Main" class="site-nav" style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
 <a href="index.html" style="display: flex; align-items: baseline; gap: 7px; text-decoration: none; color: #00291B">
 <span style="font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 24px; letter-spacing: 0.1em">HOSCONO</span>
 <span style="font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 23px">Insights</span>
 </a>
-<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px">
+<button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+<div id="nav-links" class="nav-links" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px">
 <a href="decision-engine.html" aria-current="page" style="text-decoration: none; font-size: 15px; color: #00291B; font-weight: 500; padding-bottom: 3px; border-bottom: 2px solid #E8437A">The Decision Engine</a>
 <a href="scan.html" style="text-decoration: none; font-size: 15px; color: #00291B">The Scan</a>
 <a href="ai-training.html" style="text-decoration: none; font-size: 15px; color: #00291B">AI Training</a>
@@ -231,5 +233,16 @@
 </div>
 </footer>
 </div>
+<script>
+(function () {
+  var nav = document.querySelector(".site-nav"), btn = document.querySelector(".nav-toggle");
+  if (!nav || !btn) return;
+  btn.addEventListener("click", function () {
+    var open = nav.classList.toggle("is-open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+    btn.textContent = open ? "Close" : "Menu";
+  });
+})();
+</script>
 </body>
 </html>

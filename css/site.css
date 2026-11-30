@@ -31,3 +31,25 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .hero-card { position: relative !important; width: 100% !important; margin-top: -60px; padding: 0 16px; }
   [style*="max-width: 1240px"] { padding-left: 20px !important; padding-right: 20px !important; }
 }
+
+/* Mobile menu: on phones the links fold behind a Menu button (only when JavaScript runs, so links stay reachable without it) */
+.nav-toggle { display: none; }
+@media (max-width: 760px) {
+  .js .nav-toggle {
+    display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px;
+    background: transparent; color: #00291B; border: 1px solid #00291B; border-radius: 0;
+    font: inherit; font-size: 15px; font-weight: 500; cursor: pointer;
+  }
+  .js .site-nav .nav-links { display: none !important; }
+  .js .site-nav.is-open .nav-links {
+    display: flex !important; flex-direction: column; align-items: stretch !important;
+    gap: 0 !important; width: 100%; border-top: 1px solid rgba(0,41,27,0.18);
+  }
+  .js .site-nav.is-open .nav-links a {
+    display: flex !important; align-items: center; min-height: 52px; font-size: 17px !important;
+    border-bottom: 1px solid rgba(0,41,27,0.18);
+  }
+  .js .site-nav.is-open .nav-links a:last-child {
+    justify-content: center; margin-top: 16px; border-bottom: 3px solid #E8437A;
+  }
+}

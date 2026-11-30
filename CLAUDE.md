@@ -19,6 +19,7 @@ Plain HTML and CSS, no build step, no framework. Open `index.html` in a browser 
 | `images/` | All photos, already cropped and compressed |
 
 Menu on every page: The Decision Engine · The Scan · AI Training · About · [Book a Scan] button.
+On phones (max 760px) the links fold behind a Menu button (`.nav-toggle`, small script at the end of each page, styles in `css/site.css`). Without JavaScript the links stay visible.
 The header and footer are repeated in each file. If you change one, change all seven.
 
 Most styling is inline, exported 1:1 from the design canvas. When refactoring into classes, keep the
@@ -58,7 +59,7 @@ Do not replace this file with an uncropped version, and do not change the crop o
 - [x] Prices (excl. VAT, based on a € 1,400 day rate): Scan from € 3,950; Build typically € 7,500 to € 17,500; Decision Engine from € 1,450 per month; inspiration session € 1,100; workshop half day € 2,250, full day € 3,750. Scan lead time: 3 to 4 weeks.
 - [ ] Decision Engine: `[SYSTEMS LIST TBD]` (which PMS, POS and accounting packages are supported).
 - [x] AI Training: kept general on purpose (no fixed duration, group size or session count on the site). Do not add these placeholders back.
-- [ ] Home: `[BENCHMARK SOURCE TBD]` (market comparison data source) and the breakfast photo in the closing section (`[PHOTO TBD]`).
+- [x] Home: market comparison kept general on purpose (no benchmark source named). Breakfast photo added (`images/breakfast-room.webp`, AI generated, see the photo note below).
 - [ ] About: holiday park card `[CLIENT NAME OR DESCRIPTION TBD]`.
 - [x] Client names (About, Home): client permission confirmed by Kristina (November 2026).
 - [x] Email address stays kristina@hoscono.com for now (decision November 2026).
