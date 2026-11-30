@@ -51,7 +51,7 @@ Do not replace this file with an uncropped version, and do not change the crop o
 ## Open items before launch
 
 - [x] Form on `book-a-scan.html` posts to Formspree (endpoint `maqkzloj`, same as the old site). Test one real submission after launch.
-- [ ] Calendar link for "Book 30 minutes" on `book-a-scan.html` (`[CALENDAR LINK TBD]`).
+- [x] Calendar link for "Book 30 minutes" on `book-a-scan.html`: Microsoft Bookings, 30 minute introductory call.
 - [x] KvK number in the footer of every page: 98432362.
 - [ ] Prices and lead times: `[FIXED PRICE TBD]`, `[LEAD TIME TBD]`, `[PRICE TBD]`, `[RANGE TBD]`, `[PRICING TIERS TBD]`.
 - [ ] Decision Engine: `[SYSTEMS LIST TBD]` (which PMS, POS and accounting packages are supported).
