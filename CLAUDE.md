@@ -53,7 +53,7 @@ Do not replace this file with an uncropped version, and do not change the crop o
 - [x] Form on `book-a-scan.html` posts to Formspree (endpoint `maqkzloj`, same as the old site). Test one real submission after launch.
 - [x] Calendar link for "Book 30 minutes" on `book-a-scan.html`: Microsoft Bookings, 30 minute introductory call.
 - [x] KvK number in the footer of every page: 98432362.
-- [x] Prices (excl. VAT, based on a € 1,400 day rate): Scan from € 3,950; Build typically € 7,500 to € 17,500; Decision Engine from € 1,450 per month; inspiration session € 1,100; workshop half day € 2,250, full day € 3,750. Still open: `[LEAD TIME TBD]` for the Scan.
+- [x] Prices (excl. VAT, based on a € 1,400 day rate): Scan from € 3,950; Build typically € 7,500 to € 17,500; Decision Engine from € 1,450 per month; inspiration session € 1,100; workshop half day € 2,250, full day € 3,750. Scan lead time: 3 to 4 weeks.
 - [ ] Decision Engine: `[SYSTEMS LIST TBD]` (which PMS, POS and accounting packages are supported).
 - [ ] AI Training: `[DURATION TBD]`, `[GROUP SIZE TBD]`, `[NUMBER OF SESSIONS TBD]`, `[FOLLOW UP SESSION TBD]`.
 - [ ] Home: `[BENCHMARK SOURCE TBD]` (market comparison data source) and the breakfast photo in the closing section (`[PHOTO TBD]`).
