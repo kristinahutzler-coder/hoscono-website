@@ -1,381 +1,213 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About — HOSCONO Insights</title>
-  <meta name="description" content="Kristina van den Berg-Hutzler — fractional CFO based in Amsterdam, originally from Germany. Strategic finance, FP&A, and coaching for Dutch and German scale-ups.">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About Kristina van den Berg-Hutzler | HOSCONO Insights</title>
+<meta name="description" content="Strategic finance with a human core. Kristina van den Berg-Hutzler, Amsterdam.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="site">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--g:'EB Garamond',Georgia,serif;--s:'DM Sans',Arial,sans-serif;--green:#18412B;--deep:#00291B;--ivory:#F3EEE4;--ivory2:#EDE8DC;--px:#E8437A}
-.site{font-family:var(--s);background:var(--ivory);color:var(--green);width:100%;overflow-x:hidden}
-.nav{background:var(--deep);padding:16px 32px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;position:sticky;top:0;z-index:100;border-bottom:0.5px solid rgba(243,238,228,0.1)}
-.logo-wrap{display:flex;flex-direction:column;align-items:center;line-height:1;text-decoration:none;justify-self:center}
-.logo-main{font-family:var(--s);font-size:24px;letter-spacing:6px;font-weight:600;color:var(--ivory)}
-.logo-sub{font-family:var(--g);font-size:15px;font-style:italic;color:var(--ivory);opacity:0.45;margin-top:3px}
-.nav-group-left{display:flex;gap:4px;align-items:center}
-.nav-group-right{display:flex;gap:4px;align-items:center;justify-content:flex-end}
-.nav-link{color:var(--ivory);font-size:14px;text-decoration:none;opacity:0.75;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:3px;transition:opacity 0.2s,background 0.2s}
-.nav-link:hover{opacity:1;background:rgba(243,238,228,0.08)}
-.nav-cta{background:var(--px);color:#fff;padding:9px 20px;border-radius:3px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:7px;margin-left:8px;text-decoration:none}
-.about-hero{background:var(--deep);display:grid;grid-template-columns:55% 45%;height:90vh;max-height:650px;min-height:500px;position:relative;overflow:hidden}
-.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(243,238,228,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(243,238,228,0.03) 1px,transparent 1px);background-size:40px 40px;pointer-events:none}
-.about-left{padding:72px 48px 72px 32px;position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;margin-bottom:20px;font-size:14px;letter-spacing:2px;color:var(--px)}
-.eyebrow i{font-size:17px}
-.about-left h1{font-family:var(--g);font-size:56px;font-weight:400;line-height:1.2;color:var(--ivory);margin-bottom:16px}
-.about-left h1 em{font-style:italic;color:var(--px)}
-.about-left p{font-size:18px;color:var(--ivory);opacity:0.78;line-height:1.85;font-weight:300;max-width:440px}
-.about-right{position:relative;overflow:hidden}
-.about-photo{width:100%;height:100%;object-fit:cover;object-position:center 50%}
-.about-overlay{position:absolute;inset:0;background:linear-gradient(to right, var(--deep) 0%, transparent 25%)}
-.about-bio{padding:72px 32px;background:var(--ivory);display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
-.bio-left h2{font-family:var(--g);font-size:32px;font-weight:400;margin-bottom:20px;line-height:1.3}
-.bio-left h2 em{font-style:italic;color:var(--px)}
-.bio-text{font-size:16px;line-height:1.85;opacity:0.8;font-weight:300;margin-bottom:14px}
-.bio-right{display:flex;flex-direction:column;gap:14px}
-.bio-card{background:#fff;border:0.5px solid rgba(24,65,43,0.1);border-radius:4px;padding:20px 22px;display:flex;align-items:flex-start;gap:14px}
-.bio-card.featured{border-left:2px solid var(--px)}
-.bio-card i{font-size:20px;color:var(--px);flex-shrink:0;margin-top:2px}
-.bio-card-text h4{font-family:var(--g);font-size:16px;font-style:italic;margin-bottom:3px}
-.bio-card-text p{font-size:14px;opacity:0.72;line-height:1.6;font-weight:300}
-.assignments{padding:64px 32px 40px;background:var(--green)}
-.sec-label{display:inline-flex;align-items:center;gap:8px;font-size:14px;letter-spacing:2px;color:var(--px);margin-bottom:20px}
-.sec-label i{font-size:17px}
-.assignments h2{font-family:var(--g);font-size:32px;font-weight:400;margin-bottom:8px;line-height:1.3;color:var(--ivory)}
-.assignments h2 em{font-style:italic;color:var(--px)}
-.assignments-sub{font-size:16px;opacity:0.6;max-width:500px;line-height:1.7;margin-bottom:40px;font-weight:300;color:var(--ivory)}
-.assignments-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:16px}
-.assign-card-wide{background:#fff;border:0.5px solid rgba(24,65,43,0.1);border-radius:4px;padding:24px;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start}
-.assign-card{background:var(--ivory);border:none;border-radius:4px;padding:24px;transition:transform 0.2s}
-.assign-card:hover{transform:translateY(-3px)}
-.assign-tag{font-size:11px;letter-spacing:1.5px;color:var(--px);font-weight:500;display:block;margin-bottom:12px}
-.assign-card h3{font-family:var(--g);font-size:19px;font-style:italic;margin-bottom:6px}
-.assign-rev{font-size:12px;color:var(--green);opacity:0.45;margin-bottom:10px;font-weight:500}
-.assign-clients{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
-.assign-client{font-size:11px;background:rgba(24,65,43,0.06);border:0.5px solid rgba(24,65,43,0.12);border-radius:2px;padding:4px 9px;color:var(--green);opacity:0.72;font-weight:500}
-.assign-card p{font-size:15px;opacity:0.72;line-height:1.65;font-weight:300}
-.about-human{background:var(--green);padding:72px 32px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
-
-/* CLIENT LOGO BAR */
-.logo-bar{background:var(--ivory2);padding:64px 32px;border-top:0.5px solid rgba(24,65,43,0.08);scroll-margin-top:850px}
-.logo-bar-label{display:block;text-align:center;font-size:13px;letter-spacing:2px;color:var(--green);opacity:0.5;margin-bottom:40px;font-weight:600}
-.logo-row{display:flex;justify-content:center;align-items:center;gap:0;flex-wrap:wrap}
-.logo-item{padding:16px 32px;border-right:0.5px solid rgba(24,65,43,0.12);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
-.logo-item:last-child{border-right:none}
-.logo-text{font-family:var(--s);font-size:17px;font-weight:600;color:var(--green);opacity:0.7;letter-spacing:1px;text-transform:uppercase;transition:opacity 0.2s;white-space:nowrap}
-.logo-item:hover .logo-text{opacity:1}
-.logo-sublabel{font-family:var(--s);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--green);opacity:0.45;font-weight:500}
-.human-left h2{font-family:var(--g);font-size:32px;font-weight:400;color:var(--ivory);margin-bottom:16px;line-height:1.3}
-.human-left h2 em{font-style:italic;color:var(--px)}
-.human-left p{font-size:16px;color:var(--ivory);opacity:0.8;line-height:1.85;font-weight:300;margin-bottom:14px}
-.human-right{position:relative}
-.human-photo{width:100%;border-radius:4px;display:block;object-fit:cover;max-height:420px}
-.human-caption{font-size:12px;color:var(--ivory);opacity:0.4;margin-top:10px;font-style:italic;text-align:center}
-.about-values{padding:64px 32px;background:var(--ivory)}
-.values-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:32px}
-.value-card{background:var(--ivory2);border:0.5px solid rgba(24,65,43,0.08);border-radius:4px;padding:24px}
-.value-card i{font-size:24px;color:var(--px);display:block;margin-bottom:14px}
-.value-card h3{font-family:var(--g);font-size:19px;font-style:italic;margin-bottom:8px}
-.value-card p{font-size:15px;opacity:0.72;line-height:1.65;font-weight:300}
-.about-cta{background:var(--deep);padding:56px 32px;display:flex;justify-content:space-between;align-items:center;gap:32px}
-.about-cta h2{font-family:var(--g);font-size:28px;font-style:italic;color:var(--ivory);margin-bottom:8px}
-.about-cta p{font-size:15px;color:var(--ivory);opacity:0.65;font-weight:300}
-.hero-btn{display:inline-flex;align-items:center;gap:10px;background:#E8437A;color:#fff;font-size:14px;font-weight:600;padding:15px 30px;border:none;border-radius:3px;cursor:pointer;flex-shrink:0}
-.footer{background:var(--deep);padding:24px 32px;display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid rgba(243,238,228,0.06)}
-.footer-left{display:flex;flex-direction:column;gap:2px}
-.footer-logo{font-family:var(--s);font-size:14px;letter-spacing:4px;font-weight:600;color:var(--ivory);opacity:0.55}
-.footer-sub{font-family:var(--g);font-size:11px;font-style:italic;color:var(--ivory);opacity:0.3}
-.footer-links{display:flex;gap:24px}
-.footer-link{font-size:12px;color:var(--ivory);opacity:0.35;text-decoration:none;display:flex;align-items:center;gap:5px}
-.footer-link:hover{opacity:0.6}
-
-/* ===== HAMBURGER MENU (hidden above 640px) ===== */
-.hamburger-btn{display:none;background:none;border:none;color:var(--ivory);font-size:24px;cursor:pointer;padding:4px 8px;line-height:1}
-.mobile-menu-overlay{display:none;position:fixed;inset:0;background:var(--deep);z-index:200;flex-direction:column;padding:24px;animation:fadeIn 0.2s ease}
-.mobile-menu-overlay.open{display:flex}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-.mobile-menu-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
-.mobile-menu-close{background:none;border:none;color:var(--ivory);font-size:26px;cursor:pointer;padding:4px 8px}
-.mobile-menu-links{display:flex;flex-direction:column;gap:8px}
-.mobile-menu-links a{color:var(--ivory);font-size:18px;text-decoration:none;opacity:0.85;display:flex;align-items:center;gap:12px;padding:14px 8px;border-bottom:0.5px solid rgba(243,238,228,0.1)}
-.mobile-menu-links a i{font-size:20px;color:var(--px)}
-.mobile-menu-links .nav-cta{margin:16px 8px 0;justify-content:center;padding:14px}
-
-/* ===== TABLET (≤968px) ===== */
-@media(max-width:968px){
-  .about-hero{grid-template-columns:1fr;height:auto;max-height:none}
-  .about-left{padding:64px 28px 40px}
-  .about-left h1{font-size:40px}
-  .about-right{height:280px}
-  .about-bio,.about-human{grid-template-columns:1fr;gap:40px}
-  .assignments-grid,.values-grid{grid-template-columns:1fr}
-  .assign-card-wide{grid-template-columns:1fr}
-}
-
-/* ===== MOBILE (≤640px) ===== */
-@media(max-width:640px){
-  .nav{grid-template-columns:auto auto;padding:12px 16px;gap:8px}
-  .nav-group-left{display:none}
-  .logo-wrap{justify-self:start}
-  .logo-main{font-size:17px;letter-spacing:4px}
-  .nav-group-right{gap:6px}
-  .nav-group-right .nav-link{display:none}
-  .nav-group-right .nav-cta{display:none}
-  .hamburger-btn{display:block}
-
-  .about-left{padding:48px 20px 32px}
-  .about-left h1{font-size:30px}
-  .about-left p{font-size:15px}
-  .about-right{height:200px}
-
-  .about-bio{padding:48px 20px}
-  .bio-left h2{font-size:24px}
-  .bio-text{font-size:14px}
-  .bio-card{padding:16px}
-
-  .assignments{padding:48px 20px}
-  .assignments h2{font-size:24px}
-  .assign-card{padding:18px}
-
-  .about-human{padding:48px 20px}
-  .logo-bar{padding:40px 16px}
-  .logo-item{padding:12px 16px;border-right:none;border-bottom:0.5px solid rgba(24,65,43,0.12);width:100%}
-  .logo-row{flex-direction:column;align-items:stretch}
-  .logo-item:last-child{border-bottom:none}
-  .human-left h2{font-size:24px}
-  .human-photo{object-position:center;max-height:180px}
-
-  .about-values{padding:48px 20px}
-  .value-card{padding:18px}
-
-  .about-cta{flex-direction:column;align-items:flex-start;gap:20px;padding:40px 20px}
-  .about-cta h2{font-size:22px}
-
-  .footer{flex-direction:column;gap:16px;text-align:center;padding:24px 20px}
-  .footer-links{flex-wrap:wrap;justify-content:center;gap:16px}
-}
-</style>
-
-<div class="site">
-<nav class="nav">
-  <div class="nav-group-left">
-    <a href="index.html#services" class="nav-link"><i class="ti ti-layout-grid"></i> Services</a>
-    <a href="about.html" class="nav-link"><i class="ti ti-user"></i> About</a>
-  </div>
-  <a class="logo-wrap" href="index.html"><span class="logo-main">HOSCONO</span><span class="logo-sub">Insights</span></a>
-  <div class="nav-group-right">
-    <a href="#logo-bar" class="nav-link"><i class="ti ti-trophy"></i> Track record</a>
-    <a href="contact.html" class="nav-cta"><i class="ti ti-arrow-right"></i> CONTACT</a>
-    <button class="hamburger-btn" id="hamburger-open" aria-label="Open menu"><i class="ti ti-menu-2"></i></button>
-  </div>
+<div style="background: #F3EEE4; color: #00291B; font-family: 'DM Sans', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 17px; line-height: 1.55">
+<header style="border-bottom: 1px solid rgba(0,41,27,0.18)">
+<nav aria-label="Main" style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="index.html" style="display: flex; align-items: baseline; gap: 7px; text-decoration: none; color: #00291B">
+<span style="font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 24px; letter-spacing: 0.1em">HOSCONO</span>
+<span style="font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 23px">Insights</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px">
+<a href="decision-engine.html" style="text-decoration: none; font-size: 15px; color: #00291B">The Decision Engine</a>
+<a href="scan.html" style="text-decoration: none; font-size: 15px; color: #00291B">The Scan</a>
+<a href="ai-training.html" style="text-decoration: none; font-size: 15px; color: #00291B">AI Training</a>
+<a href="about.html" aria-current="page" style="text-decoration: none; font-size: 15px; color: #00291B; font-weight: 500; padding-bottom: 3px; border-bottom: 2px solid #E8437A">About</a>
+<a href="book-a-scan.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #18412B; color: #F3EEE4; text-decoration: none; font-size: 15px; font-weight: 500">Book a Scan</a>
+</div>
 </nav>
+</header>
 
-<div class="mobile-menu-overlay" id="mobile-menu">
-  <div class="mobile-menu-top">
-    <span class="logo-main" style="font-size:18px;letter-spacing:4px">HOSCONO</span>
-    <button class="mobile-menu-close" id="hamburger-close" aria-label="Close menu"><i class="ti ti-x"></i></button>
-  </div>
-  <div class="mobile-menu-links">
-    <a href="index.html#services"><i class="ti ti-layout-grid"></i> Services</a>
-    <a href="about.html"><i class="ti ti-user"></i> About</a>
-    <a href="#logo-bar"><i class="ti ti-trophy"></i> Track record</a>
-    <a href="contact.html" class="nav-cta"><i class="ti ti-arrow-right"></i> CONTACT</a>
-  </div>
+<!-- HERO -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 80px">
+<img src="images/kristina-portrait.jpg" alt="Portrait of Kristina van den Berg-Hutzler, smiling, outdoors in evening light" style="display: block; flex: 0 1 440px; min-width: 260px; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 26px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B">About</p>
+<h1 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5.2vw, 70px); line-height: 1.04; letter-spacing: -0.01em">Strategic finance, <em style="font-style: italic">with a human core.</em></h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.5">Kristina van den Berg-Hutzler is a finance partner for owners and leadership teams, based in Amsterdam and originally from Germany. After a career in strategy and corporate finance, she now works where finance, data and AI meet, with a growing focus on hospitality.</p>
+<p style="margin: 0; font-size: 17px">She connects the numbers from every part of a business, and works with the people who run it to act on them. The approach is coaching driven: helping people see the story behind the numbers.</p>
+<blockquote style="margin: 8px 0 0; padding: 20px 0 0; border-top: 1px solid rgba(0,41,27,0.18); font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 26px; line-height: 1.3">“Lasting impact comes when data truly connects with people.”</blockquote>
 </div>
+</section>
 
-<div class="about-hero">
-  <div class="hero-grid"></div>
-  <div class="about-left">
-    <div class="eyebrow"><i class="ti ti-user"></i> ABOUT KRISTINA</div>
-    <h1> Strategic finance,<br><em>with a human core.</em></h1>
-    <p>I bring clarity by connecting numbers to strategy and finance to the wider business. Lasting impact comes when data truly connects with people.</p>
-  </div>
-  <div class="about-right">
-    <img class="about-photo" src="HOB_5914.jpg" alt="Kristina van den Berg-Hutzler">
-    <div class="about-overlay"></div>
-  </div>
+<!-- HOSPITALITY -->
+<section style="border-top: 1px solid rgba(0,41,27,0.18)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 104px 32px; display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px 80px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B">Why hospitality</p>
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">From fractional CFO <em>to the hotel floor.</em></h2>
+<p style="margin: 0; font-size: 18px">The work started as fractional CFO for scale-ups. Then the hotel projects came, and kept coming. Each one showed the same thing: hotels have more data than most businesses, and less of it connected.</p>
+<p style="margin: 0; font-size: 18px">Working inside those projects, from the castle hotel at Kasteel de Hooge Vuursche to a hotel and long stay concept for Tera Adora and a holiday park with its own F&amp;B, built the hotel knowledge that HOSCONO Insights now runs on: how a room night, a cover and a shift end up in GOP.</p>
 </div>
-
-<div class="about-bio">
-  <div class="bio-left">
-    <h2>Numbers that explain.<br><em>Decisions that follow.</em></h2>
-    <p class="bio-text">I'm a fractional CFO and FP&amp;A lead based in Amsterdam, originally from Germany, working with organisations at the intersection of strategy, finance, and data.</p>
-    <p class="bio-text">I help leadership teams turn financial data into meaningful insights that drive confident decisions and sustainable growth. My work ranges from building finance teams and designing reporting structures to guiding complex transformations, always aligned to where the organisation wants to go.</p>
-    <p class="bio-text">I combine strong analytical expertise with a coaching-driven approach. I enjoy helping people connect with the story behind the numbers - not just understanding the data, but acting on it with clarity and confidence.</p>
-    <p class="bio-text">Having grown up in Germany and spent the past decade building my career in the Netherlands, I work comfortably across both. For scale-ups with German investors, German leadership, or German market ambitions, that means board conversations, investor updates, and day to day finance discussions can run natively in German, without translation lag or nuance lost between the numbers and the room.</p>
-  </div>
-  <div class="bio-right">
-    <div class="bio-card featured">
-      <i class="ti ti-cpu"></i>
-      <div class="bio-card-text">
-        <h4>Fractional CFO / FP&amp;A Lead: several companies</h4>
-        <p>As a Finance &amp; Data Strategy Partner, helping organisations bring clarity to their financial landscape. Connecting numbers to strategy, building reporting structures, and turning data into decisions that drive growth.</p>
-      </div>
-    </div>
-    <div class="bio-card">
-      <i class="ti ti-building-skyscraper"></i>
-      <div class="bio-card-text">
-        <h4>Head of Finance: iDEAL / Currence</h4>
-        <p>Led all financial aspects reporting directly to the CEO, with a focus on efficiency and data transparency. Managed the financial and operational transition to Wero following the acquisition.</p>
-      </div>
-    </div>
-    <div class="bio-card">
-      <i class="ti ti-chart-line"></i>
-      <div class="bio-card-text">
-        <h4>Global Finance Manager: FrieslandCampina</h4>
-        <p>Advanced financial modelling to drive strategic decisions, revenue optimisation, and cross-border pricing across global markets.</p>
-      </div>
-    </div>
-    <div class="bio-card">
-      <i class="ti ti-bulb"></i>
-      <div class="bio-card-text">
-        <h4>Strategy Consulting: Monitor Deloitte</h4>
-        <p>Started career at the intersection of strategy and business. Munich-based, analytically rigorous.</p>
-      </div>
-    </div>
-  </div>
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="margin: 0 0 16px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #4A5A50">Built up in hotel projects</p>
+<ol style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #00291B">
+<li style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">01</span><span style="font-size: 18px">Cashflow and liquidity planning through the seasons</span></li>
+<li style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">02</span><span style="font-size: 18px">Monthly reporting that owners and GMs both use</span></li>
+<li style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">03</span><span style="font-size: 18px">Labour and F&amp;B cost connected to occupancy and covers</span></li>
+<li style="display: flex; gap: 20px; padding: 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">04</span><span style="font-size: 18px">Finance processes that hold up as the business grows</span></li>
+</ol>
 </div>
-
-<div class="assignments">
-  <div class="sec-label"><i class="ti ti-briefcase"></i> RECENT ASSIGNMENTS</div>
-  <h2>A selection of<br><em>recent industry work.</em></h2>
-  <p class="assignments-sub">Across sectors and stages from fast-growing scale-ups to established organisations navigating change.</p>
-  <div class="assignments-grid">
-    <div class="assign-card">
-      <span class="assign-tag">FASHION &amp; RETAIL</span>
-      <h3>Finance transformation</h3>
-      <p class="assign-rev">± €100M REVENUE</p>
-      <div class="assign-clients"><span class="assign-client">ULAC (fmr. Scotch &amp; Soda)</span></div>
-      <p>Supporting finance transformation for an international fashion brand through an American acquisition. Reorganising the finance team, redesigning reporting structures, and rebuilding data-driven insights post-transaction.</p>
-    </div>
-    <div class="assign-card">
-      <span class="assign-tag">HOSPITALITY</span>
-      <h3>Clarity &amp; structure</h3>
-      <p class="assign-rev">± €3–10M REVENUE</p>
-      <div class="assign-clients">
-        <span class="assign-client">Kasteel de Hooge Vuursche</span>
-      </div>
-      <p>Partnering with hotels and hospitality venues to bring financial clarity and operational alignment. From cashflow and reporting to future-proof finance processes.</p>
-    </div>
-    <div class="assign-card">
-      <span class="assign-tag">TECH &amp; SCALE-UPS</span>
-      <h3>Fractional CFO</h3>
-      <p class="assign-rev">SCALING TECH &amp; SAAS</p>
-      <div class="assign-clients">
-        <span class="assign-client">Deeploy</span>
-        <span class="assign-client">Conway</span>
-      </div>
-      <p>Acting as fractional CFO for fast-growing tech companies, building finance functions designed to scale with the business, not just keep up with it. From reporting structures to investor-ready financial governance.</p>
-    </div>
-  </div>
-  <div class="assign-card" style="grid-column:1/-1">
-    <span class="assign-tag">REAL ESTATE &amp; INVESTMENTS</span>
-    <h3>Investor-ready modelling</h3>
-    <div class="assign-clients" style="margin-top:8px">
-      <span class="assign-client">TeraAdora</span>
-      <span class="assign-client">Noordzeepark</span>
-      <span class="assign-client">Mantelzorg</span>
-      <span class="assign-client">K14</span>
-    </div>
-    <p>Building investor-ready financial models for real estate and investment companies preparing for debt and equity raises. From three-way models and scenario analysis to information memoranda, translating long-term financial strategy into the language investors actually use to make decisions. Also available for independent review of AI-generated financial models, assessing assumptions, structure, and reliability before they inform a board presentation or investor conversation.</p>
-  </div>
 </div>
+</section>
 
-<!-- CLIENT LOGO BAR -->
-<div class="logo-bar" id="logo-bar">
-  <span class="logo-bar-label">TRUSTED BY FAST-GROWING COMPANIES</span>
-  <div class="logo-row">
-    <div class="logo-item">
-      <span class="logo-text">Deeploy</span>
-      <span class="logo-sublabel">Client</span>
-    </div>
-    <div class="logo-item">
-      <span class="logo-text">Kasteel de Hooge Vuursche</span>
-      <span class="logo-sublabel">Client</span>
-     </div>
-    <div class="logo-item">
-      <span class="logo-text">Conway</span>
-      <span class="logo-sublabel">Client</span>
-    </div>
-    <div class="logo-item">
-      <span class="logo-text">Tera Adora</span>
-      <span class="logo-sublabel">Client</span>
-    </div>
-    <div class="logo-item">
-      <span class="logo-text">ULAC</span>
-      <span class="logo-sublabel">Client</span>
-    </div>
-    <div class="logo-item">
-      <span class="logo-text">Feelou</span>
-      <span class="logo-sublabel">Advisory Board</span>
-    </div>
-    <div class="logo-item">
-      <span class="logo-text">iDEAL</span>
-      <span class="logo-sublabel">Former employer</span>
-    </div>
-    <div class="logo-item">
-      <span class="logo-text">FrieslandCampina</span>
-      <span class="logo-sublabel">Former employer</span>
-    </div>
-  </div>
+<!-- VALUES -->
+<section style="background: #00291B; color: #F3EEE4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 104px 32px">
+<p style="margin: 0 0 40px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(243,238,228,0.78)">How Kristina works</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 40px">
+<div style="border-top: 1px solid rgba(243,238,228,0.35); padding-top: 24px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.15"><em>Clarity over complexity</em></h3>
+<p style="margin: 0; font-size: 16px; color: rgba(243,238,228,0.85)">Finance should give leadership the confidence to act. Simple, without losing rigour.</p>
 </div>
-
-<div class="about-human">
-  <div class="human-left">
-    <h2>Beyond the<br><em>finance function.</em></h2>
-    <p>I chose to work independently not just for the work but for the space it creates. With two young children and a husband who runs his own businesses, flexibility isn't a luxury. It's how I show up fully, both at home and for my clients.</p>
-    <p>My husband and I are both entrepreneurs, often thinking about the same challenges from completely different angles. That dynamic keeps me sharp and honest.</p>
-  </div>
-  <div class="human-right">
-    <img class="human-photo" src="family.jpg" alt="Kristina with her children">
-    <p class="human-caption">Life outside the spreadsheets</p>
-  </div>
+<div style="border-top: 1px solid rgba(243,238,228,0.35); padding-top: 24px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.15"><em>Numbers connect to decisions</em></h3>
+<p style="margin: 0; font-size: 16px; color: rgba(243,238,228,0.85)">Data matters when it changes what happens on Monday morning.</p>
 </div>
-
-<div class="about-values">
-  <div class="sec-label"><i class="ti ti-star"></i> HOW I WORK</div>
-  <h2 style="font-family:var(--g);font-size:32px;font-weight:400;max-width:480px;line-height:1.3">The principles that <em style="font-style:italic;color:var(--px)">guide every engagement.</em></h2>
-  <div class="values-grid">
-    <div class="value-card"><i class="ti ti-eye"></i><h3>Clarity over complexity</h3><p>Finance should give leadership the confidence to act - not create more questions. I simplify without losing rigour.</p></div>
-    <div class="value-card"><i class="ti ti-link"></i><h3>Numbers connect to decisions</h3><p>Data is only valuable when it drives action. I always ask: what does this mean for the business, and what should we do next?</p></div>
-    <div class="value-card"><i class="ti ti-users"></i><h3>Finance serves the team</h3><p>The best finance function empowers everyone from the CEO to the commercial team. I build with people, not just for them.</p></div>
-  </div>
+<div style="border-top: 1px solid rgba(243,238,228,0.35); padding-top: 24px; display: flex; flex-direction: column; gap: 10px">
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: 30px; line-height: 1.15"><em>Finance serves the team</em></h3>
+<p style="margin: 0; font-size: 16px; color: rgba(243,238,228,0.85)">Good finance helps everyone from owner to chef. Built with people, not for them.</p>
 </div>
-
-<div class="about-cta">
-  <div><h2>Want to work together?</h2><p>Let's start with a conversation about where your finance function is and where it needs to go.</p></div>
-  <button class="hero-btn">GET IN TOUCH <i class="ti ti-arrow-right"></i></button>
 </div>
+</div>
+</section>
 
-<footer class="footer">
-  <div class="footer-left"><span class="footer-logo">HOSCONO</span><span class="footer-sub">Insights</span></div>
-  <div class="footer-links">
-    <a href="#" class="footer-link"><i class="ti ti-map-pin"></i> Amsterdam</a>
-    <a href="contact.html" class="footer-link"><i class="ti ti-mail"></i> kristina@hoscono.com</a>
-    <a href="https://www.linkedin.com/in/kristina-van-den-berg-hutzler-50b53b76/" target="_blank" class="footer-link"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
-  </div>
+<!-- CAREER -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 40px 80px">
+<div style="flex: 1 1 320px; min-width: 0">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B; margin-bottom: 20px">Career</p>
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">From strategy consulting <em>to hotel finance.</em></h2>
+</div>
+<ol style="flex: 2 1 600px; min-width: 0; list-style: none; margin: 0; padding: 0; border-top: 1px solid #00291B">
+<li style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 8px 40px; padding: 28px 0; border-bottom: 1px solid rgba(0,41,27,0.18)">
+<div><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Now</p><p style="margin: 6px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 24px; line-height: 1.2">HOSCONO Insights</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600">Finance and operations partner for hospitality</p><p style="margin: 6px 0 0; font-size: 16px">Hotel and restaurant projects: cashflow, reporting and finance processes, connecting the numbers to how the operation runs.</p></div>
+</li>
+<li style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 8px 40px; padding: 28px 0; border-bottom: 1px solid rgba(0,41,27,0.18)">
+<div><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Recent years</p><p style="margin: 6px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 24px; line-height: 1.2">Independent</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600">Fractional CFO</p><p style="margin: 6px 0 0; font-size: 16px">Scale-ups in retail, tech and real estate, with hotel projects taking a growing share of the work.</p></div>
+</li>
+<li style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 8px 40px; padding: 28px 0; border-bottom: 1px solid rgba(0,41,27,0.18)">
+<div><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Before</p><p style="margin: 6px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 24px; line-height: 1.2">iDEAL / Currence</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600">Head of Finance</p><p style="margin: 6px 0 0; font-size: 16px">All financial aspects, reporting directly to the CEO, with a focus on efficiency and data transparency. Led the financial and operational transition to Wero after the acquisition.</p></div>
+</li>
+<li style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 8px 40px; padding: 28px 0; border-bottom: 1px solid rgba(0,41,27,0.18)">
+<div><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Before</p><p style="margin: 6px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 24px; line-height: 1.2">FrieslandCampina</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600">Global Finance Manager</p><p style="margin: 6px 0 0; font-size: 16px">Advanced financial models for strategic decisions, revenue optimisation and cross border pricing across global markets.</p></div>
+</li>
+<li style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 8px 40px; padding: 28px 0; border-bottom: 1px solid rgba(0,41,27,0.18)">
+<div><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Start</p><p style="margin: 6px 0 0; font-family: 'EB Garamond', Georgia, serif; font-size: 24px; line-height: 1.2">Monitor Deloitte, Munich</p></div>
+<div><p style="margin: 0; font-size: 17px; font-weight: 600">Strategy consultant</p><p style="margin: 6px 0 0; font-size: 16px">Where it began: at the intersection of strategy and business.</p></div>
+</li>
+</ol>
+</div>
+</section>
+
+<!-- RECENT WORK -->
+<section style="background: #EAE3D5">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; margin-bottom: 48px">
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">Recent assignments.</h2>
+<p style="margin: 0; max-width: 420px; color: #4A5A50; font-size: 16px">Hospitality first, with roots in retail, tech and real estate. The common thread: numbers that leadership can act on.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px">
+<div style="border: 1px solid rgba(0,41,27,0.18); padding: 28px; display: flex; flex-direction: column; gap: 10px; background: #F3EEE4">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Hospitality · about €3 to 10M revenue</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1.15">Kasteel de Hooge Vuursche</h3>
+<p style="margin: 0; font-size: 16px">Cashflow, reporting and future proof finance processes for a castle hotel and venue.</p>
+</div>
+<div style="border: 1px solid rgba(0,41,27,0.18); padding: 28px; display: flex; flex-direction: column; gap: 10px; background: #F3EEE4">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Hospitality real estate</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1.15">Tera Adora</h3>
+<p style="margin: 0; font-size: 16px">Investor ready financial model for a concept with a hotel component and long stay rooms.</p>
+</div>
+<div style="border: 1px solid rgba(0,41,27,0.18); padding: 28px; display: flex; flex-direction: column; gap: 10px; background: #F3EEE4">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Leisure · holiday homes with F&amp;B</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1.15">Holiday park operator</h3>
+<p style="margin: 0; font-size: 16px">Financial model for a park of holiday homes with its own restaurant and facilities. [CLIENT NAME OR DESCRIPTION TBD]</p>
+</div>
+<div style="border: 1px solid rgba(0,41,27,0.18); padding: 28px; display: flex; flex-direction: column; gap: 10px; background: #F3EEE4">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Retail · about €100M revenue</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1.15">ULAC (formerly Scotch &amp; Soda)</h3>
+<p style="margin: 0; font-size: 16px">Finance transformation through an American acquisition.</p>
+</div>
+<div style="border: 1px solid rgba(0,41,27,0.18); padding: 28px; display: flex; flex-direction: column; gap: 10px; background: #F3EEE4">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Tech and SaaS</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1.15">Deeploy · Conway</h3>
+<p style="margin: 0; font-size: 16px">Fractional CFO for scaling technology companies.</p>
+</div>
+<div style="border: 1px solid rgba(0,41,27,0.18); padding: 28px; display: flex; flex-direction: column; gap: 10px; background: #F3EEE4">
+<p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Real estate and investment</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 26px; line-height: 1.15">Noordzeepark · Mantelzorg · K14</h3>
+<p style="margin: 0; font-size: 16px">Investor ready financial models, and independent review of AI generated financial models.</p>
+</div>
+</div>
+<p style="margin: 56px 0 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #4A5A50">Track record</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 12px">
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Kasteel de Hooge Vuursche</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">ULAC</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Deeploy</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Conway</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Tera Adora</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Feelou</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">iDEAL</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">FrieslandCampina</div>
+</div>
+</div>
+</section>
+
+<!-- PERSONAL -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 48px 80px">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B">Beyond the numbers</p>
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">Three languages, <em>one Amsterdam base.</em></h2>
+<p style="margin: 0; font-size: 18px">Kristina grew up in Germany and has spent a decade in the Netherlands. Board meetings, investor conversations and day to day finance can run in German, Dutch or English, which helps businesses with German owners, investors or guests.</p>
+<p style="margin: 0; font-size: 18px">She is a mother of three in an entrepreneurial family. Her husband has the hotel business in his blood, so even family holidays come with the occasional look behind the reception desk. Working independently gives the flexibility to show up fully, at home and for clients.</p>
+<dl style="margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); border-top: 1px solid #00291B">
+<div style="padding: 16px 20px 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Languages</dt><dd style="margin: 6px 0 0">Deutsch · Nederlands · English</dd></div>
+<div style="padding: 16px 20px 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Based in</dt><dd style="margin: 6px 0 0">Amsterdam</dd></div>
+<div style="padding: 16px 20px 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Advisory</dt><dd style="margin: 6px 0 0">Feelou, advisory board</dd></div>
+</dl>
+</div>
+<!-- PRIVACY: the children may be visible as children, but their faces must stay out of frame. This image is a crop chosen by Kristina; do not swap in the uncropped family photo, and do not change the crop or aspect ratio to show more of the frame. -->
+<img src="images/kristina-family-cropped.jpg" alt="Kristina laughing outdoors with her two children beside her" style="display: block; flex: 1 1 440px; min-width: 0; width: 100%; height: auto; aspect-ratio: 1051 / 522; object-fit: cover">
+</div>
+</section>
+
+<section style="background: #18412B; color: #F3EEE4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 84px); line-height: 1">Let's talk about <em>your numbers.</em></h2>
+<p style="margin: 0; max-width: 560px; font-size: 20px">Start with a Scan, plan an AI training, or simply ask a question. The first conversation comes without a pitch.</p>
+<a href="book-a-scan.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; background: #F3EEE4; color: #00291B; text-decoration: none; font-size: 16px; font-weight: 500">Get in touch</a>
+</div>
+</section>
+
+<footer style="background: #00291B; color: #F3EEE4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; font-size: 15px">
+<div style="display: flex; align-items: baseline; gap: 7px">
+<span style="font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 22px; letter-spacing: 0.1em">HOSCONO</span>
+<span style="font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 21px">Insights</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
+<span>Amsterdam</span>
+<a href="mailto:kristina@hoscono.com" style="color: #F3EEE4; display: inline-flex; align-items: center; min-height: 44px">kristina@hoscono.com</a>
+<a href="https://www.linkedin.com/in/kristina-van-den-berg-hutzler-50b53b76/" style="color: #F3EEE4; display: inline-flex; align-items: center; min-height: 44px">LinkedIn</a>
+</div>
+<p style="margin: 0; width: 100%; padding-top: 20px; border-top: 1px solid rgba(243,238,228,0.2); font-size: 13px; color: rgba(243,238,228,0.75)">© 2026 HOSCONO Insights · KvK [TBD] · Management reporting, advice and training. Not an audit or assurance service.</p>
+</div>
 </footer>
 </div>
-</div>
-
-<script>
-(function(){
-  var openBtn=document.getElementById('hamburger-open');
-  var closeBtn=document.getElementById('hamburger-close');
-  var menu=document.getElementById('mobile-menu');
-  if(openBtn) openBtn.addEventListener('click',function(){menu.classList.add('open');});
-  if(closeBtn) closeBtn.addEventListener('click',function(){menu.classList.remove('open');});
-  if(menu) menu.querySelectorAll('a').forEach(function(link){
-    link.addEventListener('click',function(){menu.classList.remove('open');});
-  });
-})();
-</script>
 </body>
 </html>

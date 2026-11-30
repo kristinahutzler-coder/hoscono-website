@@ -1,0 +1,26 @@
+/* HOSCONO Insights: base styles. Most layout lives in inline styles, exported 1:1 from the design canvas. */
+:root {
+  --heritage-green: #18412B;   /* primary buttons, charts, positive values */
+  --shadow-green:   #00291B;   /* text, dark sections */
+  --ivory:          #F3EEE4;   /* background */
+  --fuchsia:        #E8437A;   /* accent only: one highlight, alerts, active states. Never for negative numbers, never for small text (fails contrast) */
+  --sand:           #EAE3D5;   /* alternate section background */
+  --paper:          #FBF8F1;   /* report card background */
+  --muted:          #4A5A50;   /* secondary text, passes AA on ivory */
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--ivory); }
+img { max-width: 100%; }
+a { color: var(--heritage-green); }
+a:hover { color: var(--shadow-green); }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline: 2px solid var(--fuchsia); outline-offset: 3px;
+}
+/* Phones: the hero report card stops overlapping the photo and stacks below it */
+@media (max-width: 700px) {
+  .hero-visual { padding-bottom: 0 !important; }
+  .hero-visual > img { margin-left: 0 !important; width: 100% !important; height: 380px !important; }
+  .hero-card { position: relative !important; width: 100% !important; margin-top: -60px; padding: 0 16px; }
+  [style*="max-width: 1240px"] { padding-left: 20px !important; padding-right: 20px !important; }
+}

@@ -1,465 +1,360 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HOSCONO Insights — Finance that runs. Insights that decide.</title>
-  <meta name="description" content="Fractional CFO practice for Dutch and German scale-ups. AI-powered finance functions, automated reporting, and embedded CFO leadership.">
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;1,400&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500&display=swap">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOSCONO Insights | Finance and operations insight for hospitality</title>
+<meta name="description" content="Know where your margin goes, every month. PMS, POS, rosters and accounts connected into one monthly report, reviewed and signed off.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400;1,500&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-<div class="site">
-<style>
-*{box-sizing:border-box;margin:0;padding:0}
-:root{--g:'EB Garamond',Georgia,serif;--s:'DM Sans',Arial,sans-serif;--green:#18412B;--deep:#00291B;--ivory:#F3EEE4;--ivory2:#EDE8DC;--px:#E8437A}
-.site{font-family:var(--s);background:var(--ivory);color:var(--green);width:100%;overflow-x:hidden}
+<div style="background: #F3EEE4; color: #00291B; font-family: 'DM Sans', system-ui, sans-serif; font-variant-numeric: tabular-nums; font-size: 17px; line-height: 1.55">
 
-.nav{background:var(--deep);padding:16px 32px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;border-bottom:0.5px solid rgba(243,238,228,0.1)}
-.nav-group-left{display:flex;gap:4px;align-items:center}
-.nav-group-right{display:flex;gap:4px;align-items:center;justify-content:flex-end}
-.logo-wrap{display:flex;flex-direction:column;align-items:center;line-height:1;cursor:pointer;justify-self:center}
-.logo-main{font-size:24px;letter-spacing:6px}
-.logo-sub{font-family:var(--g);font-size:13px;font-style:italic;color:var(--ivory);opacity:0.45;letter-spacing:1px;margin-top:3px}
-.nav-links{display:flex;gap:4px;align-items:center}
-.nav-link{color:var(--ivory);font-size:14px;text-decoration:none;opacity:0.75;display:inline-flex;align-items:center;gap:6px;padding:8px 14px;border-radius:3px;transition:opacity 0.2s,background 0.2s}
-.nav-link:hover{opacity:1;background:rgba(243,238,228,0.08)}
-.nav-link i{font-size:16px}
-.nav-cta{background:var(--px)!important;color:#fff!important;opacity:1!important;padding:9px 20px;border-radius:3px;font-size:14px;font-weight:600;letter-spacing:0.5px;display:inline-flex;align-items:center;gap:7px;margin-left:8px;text-decoration:none}
-.nav-cta i{font-size:15px}
-
-.hero{background:var(--deep);display:grid;grid-template-columns:55% 45%;height:90vh;max-height:650px;min-height:500px;position:relative;overflow:hidden}
-.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(243,238,228,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(243,238,228,0.03) 1px,transparent 1px);background-size:40px 40px}
-.hero-inner{position:relative;z-index:1}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;margin-bottom:24px;font-size:14px;letter-spacing:2px;color:var(--px)}
-.hero h1{font-family:var(--g);font-size:64px;font-weight:400;line-height:1.15;color:var(--ivory);max-width:600px;margin-bottom:18px}
-.hero h1 em{font-style:italic;color:var(--px)}
-.hero p{font-size:18px;color:var(--ivory);opacity:0.75;max-width:480px;line-height:1.8;margin-bottom:36px;font-weight:300}
-.hero-btn{display:inline-flex;align-items:center;gap:10px;background:#E8437A;color:#ffffff;font-family:'DM Sans',Arial,sans-serif;font-size:15px;font-weight:600;letter-spacing:0.5px;padding:16px 34px;border:none;border-radius:3px;cursor:pointer;line-height:1}
-.hero-btn i{font-size:17px;color:#fff}
-.hero-left{padding:80px 48px 88px 32px;position:relative;z-index:1;display:flex;flex-direction:column;justify-content:center}
-.hero-right{position:relative;overflow:hidden}
-.hero-photo{width:100%;height:100%;object-fit:cover;object-position:center 55%}
-.hero-overlay{position:absolute;inset:0;background:linear-gradient(to right, var(--deep) 0%, transparent 28%)}
-
-.stats{display:flex;margin-top:56px;padding-top:32px;border-top:0.5px solid rgba(243,238,228,0.1)}
-.stat{padding-right:40px;margin-right:40px;border-right:0.5px solid rgba(243,238,228,0.08)}
-.stat:last-child{border:none;padding:0;margin:0}
-.stat-v{font-family:var(--g);font-size:34px;color:var(--ivory);display:block;margin-bottom:4px}
-.stat-l{font-size:11px;color:var(--ivory);opacity:0.4;letter-spacing:1.5px;font-weight:300}
-
-.section{padding:72px 32px}
-.sec-label{display:inline-flex;align-items:center;gap:8px;font-size:12px;letter-spacing:2px;color:var(--px);margin-bottom:20px}
-h2{font-family:var(--g);font-size:38px;font-weight:400;line-height:1.3;margin-bottom:10px}
-h2 em{font-style:italic;color:var(--px)}
-.sub{font-size:17px;opacity:0.72;max-width:460px;line-height:1.8;margin-bottom:44px;font-weight:300}
-.pain-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.pain-card{background:#fff;border:0.5px solid rgba(24,65,43,0.1);border-radius:4px;padding:28px 24px}
-.card-header{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.card-icon{font-size:28px;color:var(--px)}
-.step-meta{display:flex;align-items:center;gap:4px}
-.num{font-size:14px;letter-spacing:2px;color:var(--px);opacity:0.85;font-weight:500}
-.slash{font-size:14px;color:var(--px);opacity:0.35}
-.lbl{font-size:14px;letter-spacing:2px;color:var(--green);opacity:0.5;font-weight:500}
-.pain-card h3{font-family:var(--g);font-size:21px;font-style:italic;margin-bottom:8px}
-.pain-card p{font-size:15px;opacity:0.72;line-height:1.7;font-weight:300}
-
-.svc-selector{background:var(--green);padding:64px 32px 48px}
-.svc-selector h2{color:var(--ivory)}
-.svc-selector .sub{color:var(--ivory);max-width:560px}
-.selector-hint{display:inline-flex;align-items:center;gap:8px;background:rgba(232,67,122,0.15);border:1px solid rgba(232,67,122,0.3);border-radius:20px;padding:8px 18px;margin-bottom:36px}
-.selector-hint i{font-size:15px;color:var(--px)}
-.selector-hint span{font-size:13px;color:var(--px);font-weight:500}
-.callout-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.callout-card{background:rgba(243,238,228,0.06);border:1.5px solid rgba(243,238,228,0.2);border-radius:6px;padding:32px 28px;cursor:pointer;transition:all 0.25s;position:relative}
-.callout-card:hover{background:rgba(243,238,228,0.1);border-color:rgba(243,238,228,0.4)}
-.callout-card.active{background:var(--px);border-color:var(--px)}
-.callout-card.active .callout-icon,.callout-card.active .callout-arrow{color:#fff}
-.callout-card.active .callout-label{color:rgba(255,255,255,0.6)}
-.callout-card.active .callout-title{color:#fff}
-.callout-card.active .callout-desc{color:rgba(255,255,255,0.75)}
-.callout-icon{font-size:42px;color:var(--px);display:block;margin-bottom:20px}
-.callout-label{font-size:11px;letter-spacing:2px;color:var(--ivory);opacity:0.55;display:block;margin-bottom:8px;font-weight:500}
-.callout-title{font-family:var(--g);font-size:26px;font-style:italic;color:var(--ivory);margin-bottom:10px;line-height:1.2}
-.callout-desc{font-size:16px;color:var(--ivory);opacity:0.82;line-height:1.7;font-weight:300}
-.callout-arrow{position:absolute;bottom:24px;right:24px;font-size:21px;color:var(--px);opacity:0.7}
-
-.detail-zone{display:none;background:var(--ivory2);padding:56px 32px;border-top:3px solid var(--px);animation:slideDown 0.3s ease}
-.detail-zone.visible{display:block}
-@keyframes slideDown{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:translateY(0)}}
-.detail-zone-label{display:inline-flex;align-items:center;gap:8px;font-size:14px;letter-spacing:2px;color:var(--px);margin-bottom:24px}
-.detail-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-bottom:48px}
-.svc-detail{background:#fff;border:0.5px solid rgba(24,65,43,0.1);border-radius:4px;padding:28px}
-.svc-detail.highlight{border-left:2px solid var(--px)}
-.svc-detail-label{font-size:11px;letter-spacing:1.5px;color:var(--green);opacity:0.45;display:block;margin-bottom:10px}
-.svc-detail h3{font-family:var(--g);font-size:24px;font-style:italic;color:var(--green);margin-bottom:10px}
-.svc-detail p{font-size:15px;color:var(--green);opacity:0.78;line-height:1.7;margin-bottom:18px;font-weight:300}
-.svc-detail ul{list-style:none}
-.svc-detail ul li{font-size:15px;color:var(--green);opacity:0.82;padding:7px 0 7px 20px;position:relative;border-top:0.5px solid rgba(24,65,43,0.08);font-weight:300}
-.svc-detail ul li i{font-size:14px;color:var(--px);position:absolute;left:0;top:8px}
-.how-block{background:var(--deep);border-radius:4px;padding:40px 32px;border-left:2px solid var(--px)}
-.how-label{font-size:14px;letter-spacing:2px;color:var(--px);margin-bottom:12px;display:inline-flex;align-items:center;gap:6px}
-.how-block h2{font-family:var(--g);font-size:28px;color:var(--ivory);margin-bottom:8px}
-.how-block h2 em{color:var(--px)}
-.how-block .sub{color:var(--ivory);opacity:0.68;margin-bottom:28px;max-width:480px}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.step{background:rgba(243,238,228,0.04);border:0.5px solid rgba(243,238,228,0.1);border-radius:4px;padding:24px}
-.step.act{background:rgba(232,67,122,0.12);border-color:rgba(232,67,122,0.3)}
-.step-header{display:flex;align-items:center;gap:12px;margin-bottom:14px}
-.step-header i{font-size:26px;color:var(--px)}
-.step-lbl{font-size:11px;letter-spacing:2px;color:var(--ivory);opacity:0.4;font-weight:500}
-.step h3{font-family:var(--g);font-size:19px;font-style:italic;margin-bottom:8px;color:var(--ivory)}
-.step p{font-size:15px;opacity:0.72;line-height:1.7;font-weight:300;color:var(--ivory)}
-.panel-cta{margin-top:28px;display:flex;align-items:center;gap:20px}
-.panel-cta p{font-size:15px;opacity:0.62;font-weight:300;color:var(--ivory)}
-.btn-panel{background:var(--px);color:#fff;font-size:14px;font-weight:600;padding:13px 26px;border:none;cursor:pointer;border-radius:3px;display:inline-flex;align-items:center;gap:8px}
-
-.select-prompt{display:flex;align-items:center;justify-content:center;gap:10px;padding:32px;background:var(--ivory2);color:var(--green);opacity:0.45;font-size:14px;font-weight:300}
-.select-prompt i{font-size:19px;color:var(--px)}
-.select-prompt.hidden{display:none}
-  
-.cta-s{background:var(--deep);padding:56px 32px;display:flex;justify-content:space-between;align-items:center;gap:32px}
-.cta-s h2{font-family:var(--g);font-size:30px;font-style:italic;color:var(--ivory);margin-bottom:8px}
-.cta-s .cta-sub{font-size:15px;color:var(--ivory);opacity:0.65;display:flex;align-items:center;gap:6px;font-weight:300}
-.cta-s .cta-sub i{color:var(--px)}
-.cta-btn{background:#E8437A;color:#fff;font-size:14px;font-weight:600;padding:15px 30px;border:none;cursor:pointer;border-radius:3px;display:inline-flex;align-items:center;gap:8px;flex-shrink:0}
-
-.footer{background:var(--deep);padding:24px 32px;display:flex;justify-content:space-between;align-items:center;border-top:0.5px solid rgba(243,238,228,0.06)}
-.footer-left{display:flex;flex-direction:column;gap:2px}
-.footer-logo{font-family:var(--s);font-size:14px;letter-spacing:4px;font-weight:600;color:var(--ivory);opacity:0.55}
-.footer-sub{font-family:var(--g);font-size:11px;font-style:italic;color:var(--ivory);opacity:0.3}
-.footer-links{display:flex;gap:24px;align-items:center}
-.footer-link{font-size:12px;color:var(--ivory);opacity:0.35;text-decoration:none;display:flex;align-items:center;gap:5px}
-
-/* ===== TABLET (≤968px) ===== */
-@media(max-width:968px){
-  .hero{grid-template-columns:1fr;height:auto;max-height:none}
-  .hero-left{padding:64px 28px 40px}
-  .hero h1{font-size:42px;max-width:100%}
-  .hero p{max-width:100%}
-  .hero-right{height:280px}
-  .pain-grid,.detail-grid,.steps{grid-template-columns:1fr}
-  .assignments-grid{grid-template-columns:1fr}
-  .callout-grid{grid-template-columns:1fr}
-}
-
-/* ===== HAMBURGER MENU (hidden above 640px) ===== */
-.hamburger-btn{display:none;background:none;border:none;color:var(--ivory);font-size:24px;cursor:pointer;padding:4px 8px;line-height:1}
-.mobile-menu-overlay{display:none;position:fixed;inset:0;background:var(--deep);z-index:200;flex-direction:column;padding:24px;animation:fadeIn 0.2s ease}
-.mobile-menu-overlay.open{display:flex}
-@keyframes fadeIn{from{opacity:0}to{opacity:1}}
-.mobile-menu-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:40px}
-.mobile-menu-close{background:none;border:none;color:var(--ivory);font-size:26px;cursor:pointer;padding:4px 8px}
-.mobile-menu-links{display:flex;flex-direction:column;gap:8px}
-.mobile-menu-links a{color:var(--ivory);font-size:18px;text-decoration:none;opacity:0.85;display:flex;align-items:center;gap:12px;padding:14px 8px;border-bottom:0.5px solid rgba(243,238,228,0.1)}
-.mobile-menu-links a i{font-size:20px;color:var(--px)}
-.mobile-menu-links .nav-cta{margin:16px 8px 0;justify-content:center;padding:14px}
-
-/* ===== MOBILE (≤640px) ===== */
-@media(max-width:640px){
-  .nav{grid-template-columns:auto auto;padding:12px 16px;gap:8px}
-  .nav-group-left{display:none}
-  .logo-wrap{justify-self:start}
-  .logo-main{font-size:17px;letter-spacing:4px}
-  .nav-group-right{gap:6px}
-  .nav-group-right .nav-link{display:none}
-  .nav-group-right .nav-cta{display:none}
-  .hamburger-btn{display:block}
-  .nav-cta{padding:7px 14px;font-size:11px}
-
-  .section{padding:48px 20px}
-  .svc-selector{padding:48px 20px 36px}
-  h2{font-size:26px}
-  .hero h1{font-size:32px;line-height:1.2}
-  .hero p{font-size:15px}
-  .hero-left{padding:48px 20px 32px}
-  .hero-right{height:200px}
-  .eyebrow{font-size:11px;flex-wrap:wrap}
-
-  .stats{flex-direction:column;gap:16px;margin-top:32px;padding-top:24px}
-  .stat{border-right:none;border-bottom:0.5px solid rgba(243,238,228,0.08);padding:0 0 16px 0;margin:0}
-  .stat:last-child{border-bottom:none;padding-bottom:0}
-  .stat-v{font-size:26px}
-
-  .sub{font-size:15px;margin-bottom:32px}
-  .pain-card{padding:20px 18px}
-  .pain-card h3{font-size:17px}
-
-  .callout-card{padding:24px 20px}
-  .callout-title{font-size:20px}
-  .callout-desc{font-size:14px}
-
-  .detail-zone{padding:36px 20px}
-  .svc-detail{padding:20px}
-  .how-block{padding:28px 20px}
-  .how-block h2{font-size:21px}
-  .panel-cta{flex-direction:column;align-items:flex-start;gap:12px}
-
-  .cta-s{flex-direction:column;align-items:flex-start;gap:20px;padding:40px 20px}
-  .cta-s h2{font-size:22px}
-
-  .footer{flex-direction:column;gap:16px;text-align:center;padding:24px 20px}
-  .footer-links{flex-wrap:wrap;justify-content:center;gap:16px}
-}
-</style>
-
-<div class="site">
-
-<nav class="nav">
-  <div class="nav-group-left">
-    <a href="index.html#services" class="nav-link"><i class="ti ti-layout-grid"></i> Services</a>
-    <a href="about.html" class="nav-link"><i class="ti ti-user"></i> About</a>
-  </div>
-  <a class="logo-wrap" href="index.html">
-    <span class="logo-main">HOSCONO</span>
-    <span class="logo-sub">Insights</span>
-  </a>
-  <div class="nav-group-right">
-    <a href="about.html#logo-bar" class="nav-link"><i class="ti ti-trophy"></i> Track record</a>
-    <a href="contact.html" class="nav-cta"><i class="ti ti-arrow-right"></i> CONTACT</a>
-    <button class="hamburger-btn" id="hamburger-open" aria-label="Open menu"><i class="ti ti-menu-2"></i></button>
-  </div>
+<!-- NAV -->
+<header style="border-bottom: 1px solid rgba(0,41,27,0.18)">
+<nav aria-label="Main" style="max-width: 1240px; margin: 0 auto; padding: 22px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px">
+<a href="index.html" style="display: flex; align-items: baseline; gap: 7px; text-decoration: none; color: #00291B">
+<span style="font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 24px; letter-spacing: 0.1em">HOSCONO</span>
+<span style="font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 23px">Insights</span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px">
+<a href="decision-engine.html" style="text-decoration: none; font-size: 15px; color: #00291B">The Decision Engine</a>
+<a href="scan.html" style="text-decoration: none; font-size: 15px; color: #00291B">The Scan</a>
+<a href="ai-training.html" style="text-decoration: none; font-size: 15px; color: #00291B">AI Training</a>
+<a href="about.html" style="text-decoration: none; font-size: 15px; color: #00291B">About</a>
+<a href="book-a-scan.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #18412B; color: #F3EEE4; text-decoration: none; font-size: 15px; font-weight: 500">Book a Scan</a>
+</div>
 </nav>
+</header>
 
-<div class="mobile-menu-overlay" id="mobile-menu">
-  <div class="mobile-menu-top">
-    <span class="logo-main" style="font-size:18px;letter-spacing:4px">HOSCONO</span>
-    <button class="mobile-menu-close" id="hamburger-close" aria-label="Close menu"><i class="ti ti-x"></i></button>
-  </div>
-  <div class="mobile-menu-links">
-    <a href="index.html#services"><i class="ti ti-layout-grid"></i> Services</a>
-    <a href="about.html"><i class="ti ti-user"></i> About</a>
-    <a href="about.html#logo-bar"><i class="ti ti-trophy"></i> Track record</a>
-    <a href="contact.html" class="nav-cta"><i class="ti ti-arrow-right"></i> CONTACT</a>
-  </div>
+<!-- HERO -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 72px 32px 104px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px 72px">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B">Finance &amp; operations insight for hospitality</p>
+<h1 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(44px, 5.6vw, 76px); line-height: 1.02; letter-spacing: -0.01em">Know where your margin goes. <em style="font-style: italic">Every month.</em></h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.5; max-width: 500px">Connecting your PMS, POS, rosters and accounts into one clear monthly report, reviewed and signed off by a senior finance professional. So you steer on margin, not on gut feeling.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px 28px; padding-top: 4px">
+<a href="book-a-scan.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 28px; background: #18412B; color: #F3EEE4; text-decoration: none; font-size: 16px; font-weight: 500">Book a Scan</a>
+<a href="#sample" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 500; color: #18412B; text-underline-offset: 5px">see a sample report →</a>
+</div>
+</div>
+<div class="hero-visual" style="flex: 1 1 560px; min-width: 0; position: relative; padding-bottom: 140px">
+<img src="images/hero-lounge.jpg" alt="Hotel lounge with a marble fireplace, leather armchairs and warm evening light" style="display: block; margin-left: 14%; width: 86%; height: 600px; object-fit: cover; object-position: 66% 50%">
+<div class="hero-card" style="position: absolute; left: 0; bottom: 0; width: min(390px, 86%)">
+<!-- Sample report component (fictional data). Reusable: same markup on Home, Decision Engine. -->
+<div style="width: 100%; box-sizing: border-box; background: #FBF8F1; border: 1px solid #00291B; font-family: 'DM Sans', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #00291B; font-size: 14px; line-height: 1.45; text-align: left">
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 24px; background: #00291B; color: #F3EEE4">
+<div style="display: flex; align-items: baseline; gap: 6px">
+<span style="font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 17px; letter-spacing: 0.1em">HOSCONO</span>
+<span style="font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 17px">Insights</span>
+<span style="margin-left: 10px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(243,238,228,0.8)">Monthly report</span>
+</div>
+<span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; border: 1px solid #F3EEE4; padding: 3px 8px">Sample · fictional data</span>
 </div>
 
-<section class="hero">
-  <div class="hero-grid"></div>
-  <div class="hero-left">
-  <div class="hero-inner">
-    <div class="eyebrow"><i class="ti ti-map-pin"></i> FRACTIONAL CFO · DUTCH & GERMAN SCALE-UPS</div>
-    <h1>Finance that runs.<br>Insights that <em>decide.</em></h1>
-    <p>We build AI-powered finance functions for fast-growing companies. So your numbers are always clean, reporting runs automatically, and leadership has what it needs to act.</p>
-    <button class="hero-btn">GET IN TOUCH <i class="ti ti-arrow-right"></i></button>
-    <div class="stats">
-      <div class="stat"><span class="stat-v">2 - 4 wks</span><span class="stat-l">TO FIRST AUTOMATED REPORT</span></div>
-      <div class="stat"><span class="stat-v">~80%</span><span class="stat-l">LESS MANUAL REPORTING</span></div>
-      <div class="stat"><span class="stat-v">Fixed</span><span class="stat-l">MONTHLY FEE, NO SURPRISES</span></div>
-      <div class="stat"><span class="stat-v">NL · DE · EN</span><span class="stat-l">FLUENT, NATIVE-LEVEL COMMS</span></div>
-    </div>
-  </div>
-  </div>
-  <div class="hero-right">
-    <img class="hero-photo" src="portrait.jpg" alt="Kristina van den Berg-Hutzler">
-    <div class="hero-overlay"></div>
-  </div>
-</section>
-
-<section class="section" style="background:var(--ivory)">
-  <div class="sec-label"><i class="ti ti-alert-circle"></i> THE CHALLENGE</div>
-  <h2>Most scale-ups have data.<br><em>Very few have clarity.</em></h2>
-  <p class="sub">You're growing fast but your finance function isn't keeping up, and neither are the decisions it should be driving.</p>
-  <div class="pain-grid">
-    <div class="pain-card">
-      <div class="card-header"><i class="ti ti-clock card-icon"></i><div class="step-meta"><span class="num">01</span><span class="slash">/</span><span class="lbl">TIMING</span></div></div>
-      <h3>Reporting is always late</h3>
-      <p>Month-end takes weeks. By the time numbers arrive, the moment to act has passed.</p>
-    </div>
-    <div class="pain-card">
-      <div class="card-header"><i class="ti ti-database-x card-icon"></i><div class="step-meta"><span class="num">02</span><span class="slash">/</span><span class="lbl">TRUST</span></div></div>
-      <h3>No one trusts the data</h3>
-      <p>Different versions, manual errors, no single source of truth. Leadership stops relying on the numbers.</p>
-    </div>
-    <div class="pain-card">
-      <div class="card-header"><i class="ti ti-unlink card-icon"></i><div class="step-meta"><span class="num">03</span><span class="slash">/</span><span class="lbl">CLARITY</span></div></div>
-      <h3>Finance and business are disconnected</h3>
-      <p>The P&L doesn't tell the commercial story. Investors ask questions you can't answer fast.</p>
-    </div>
-  </div>
-</section>
-
-<section class="svc-selector" id="services">
-  <div class="sec-label" style="color:var(--px);font-size:12px;letter-spacing:2px;margin-bottom:16px;display:inline-flex;align-items:center;gap:8px"><i class="ti ti-adjustments-horizontal"></i> FIND WHAT FITS YOUR COMPANY</div>
-  <h2>Choose your path<br>to <em>financial clarity.</em></h2>
-  <p class="sub" style="margin-bottom:24px">Every company is at a different stage. Select what matches yours and see exactly how we work together.</p>
-  <div class="selector-hint"><i class="ti ti-hand-click"></i><span>Click the option that fits your situation</span></div>
-  <div class="callout-grid">
-    <div class="callout-card" data-track="ai">
-      <i class="ti ti-cpu callout-icon"></i>
-      <span class="callout-label">PRODUCTIZED · FIXED FEE</span>
-      <div class="callout-title">AI-powered finance function</div>
-      <p class="callout-desc">Automated reporting, AI agents, and monthly insights built on your existing infrastructure.</p>
-      <i class="ti ti-arrow-down callout-arrow"></i>
-    </div>
-    <div class="callout-card" data-track="embedded">
-      <i class="ti ti-user-check callout-icon"></i>
-      <span class="callout-label">EMBEDDED · SENIOR LEADERSHIP</span>
-      <div class="callout-title">Embedded CFO leadership</div>
-      <p class="callout-desc">Kristina joins your team as fractional CFO: strategic finance, fundraising, and hands-on leadership.</p>
-      <i class="ti ti-arrow-down callout-arrow"></i>
-    </div>
-  </div>
-</section>
-
-<div class="select-prompt" id="select-prompt">
-  <i class="ti ti-arrow-up"></i>
-  <span>Select a path above to see how it works.</span>
-</div>  
-  
-<div class="detail-zone" id="zone-ai">
-  <div class="detail-zone-label"><i class="ti ti-cpu"></i> THE DECISION ENGINE</div>
-  <div class="detail-grid">
-    <div class="svc-detail highlight">
-      <span class="svc-detail-label">PRODUCTIZED · FIXED FEE · ~2 DAYS/MONTH</span>
-      <h3>The Decision Engine</h3>
-      <p>You're a scale-up with existing tools and a lean team. You need finance to run reliably, clean data, automated reporting, and clear insights, without a full-time CFO.</p>
-      <ul>
-        <li><i class="ti ti-check"></i>Finance Scan to map your current state</li>
-        <li><i class="ti ti-robot"></i>Always closed, always trusted</li>
-        <li><i class="ti ti-shield-check"></i>Human validation before anything goes out</li>
-        <li><i class="ti ti-check"></i>Automated P&L, cashflow & board reporting</li>
-        <li><i class="ti ti-message-chatbot"></i>Instant answers, no waiting on finance</li>
-        <li><i class="ti ti-check"></i>Monthly sparring session included</li>
-      </ul>
-    </div>
-    <div class="svc-detail">
-      <span class="svc-detail-label">BEST FOR</span>
-      <h3>Is this right for you?</h3>
-      <p>This track works well if your company is growing fast, already has an ERP or accounting system in place, and needs reporting to become reliable and automatic without hiring a full finance team.</p>
-      <ul>
-        <li><i class="ti ti-building"></i>Scale-up, 10–100 employees</li>
-        <li><i class="ti ti-chart-bar"></i>Investor or board reporting needed</li>
-        <li><i class="ti ti-tool"></i>Tools in place (Exact Online, Twinfield etc.)</li>
-        <li><i class="ti ti-coin"></i>Fixed monthly fee, predictable cost</li>
-      </ul>
-    </div>
-  </div>
-  <div class="how-block">
-    <div class="how-label"><i class="ti ti-cpu"></i> HOW IT WORKS</div>
-    <h2>From scattered data to a finance <em>function that runs itself.</em></h2>
-    <p class="sub">Three steps to automated, insight-driven finance.</p>
-    <div class="steps">
-      <div class="step">
-        <div class="step-header"><i class="ti ti-scan"></i><div class="step-meta"><span class="num">01</span><span class="slash">/</span><span class="step-lbl">DIAGNOSE</span></div></div>
-        <h3>The Finance Scan</h3>
-        <p>We map your current processes, systems, and gaps and deliver a concrete action plan for what to automate and optimise.</p>
-      </div>
-      <div class="step act">
-        <div class="step-header"><i class="ti ti-settings-automation"></i><div class="step-meta"><span class="num">02</span><span class="slash">/</span><span class="step-lbl">BUILD</span></div></div>
-        <h3>Build & automate</h3>
-        <p>We optimise your infrastructure and automate where it counts, so closing, cash and variance stop costing you time and start giving you certainty. AI agents run the mechanics in the background, with human review before anything reaches you.</p>
-      </div>
-      <div class="step">
-        <div class="step-header"><i class="ti ti-chart-line"></i><div class="step-meta"><span class="num">03</span><span class="slash">/</span><span class="step-lbl">RUN</span></div></div>
-        <h3>Monthly retainer</h3>
-        <p>Automated reports, human validation, monthly sparring session, and active steering of your finance team.</p>
-      </div>
-    </div>
-    <div class="panel-cta">
-      <button class="btn-panel">START WITH A FINANCE SCAN <i class="ti ti-arrow-right"></i></button>
-    </div>
-  </div>
+<div style="padding: 22px 24px 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 6px 16px">
+<div>
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 28px; line-height: 1.1">Hotel Amstelkade</h2>
+<p style="margin: 4px 0 0; font-size: 13px; color: #4A5A50">Amsterdam · 120 rooms</p>
+</div>
+<p style="margin: 0; font-size: 13px; font-weight: 500">October 2026</p>
 </div>
 
-<div class="detail-zone" id="zone-embedded">
-  <div class="detail-zone-label"><i class="ti ti-user-check"></i> FINANCE TRANSFORMATION</div>
-  <div class="detail-grid">
-    <div class="svc-detail highlight">
-      <span class="svc-detail-label">EMBEDDED · 2–4 DAYS/WEEK</span>
-      <h3>Finance Transformation</h3>
-      <p>Your company is at an inflection point. You need a senior finance leader who understands your business, sits in the room, and drives the decisions that determine whether you scale or stall.</p>
-      <ul>
-        <li><i class="ti ti-check"></i>Kristina embedded in your leadership team</li>
-        <li><i class="ti ti-check"></i>Strategic finance, FP&A & scenario modelling</li>
-        <li><i class="ti ti-robot"></i>AI implementation in your finance function</li>
-        <li><i class="ti ti-check"></i>Fundraising preparation & investor relations</li>
-        <li><i class="ti ti-check"></i>Board reporting & prep</li>
-        <li><i class="ti ti-users"></i>Finance team leadership, hiring & steering</li>
-      </ul>
-    </div>
-    <div class="svc-detail">
-      <span class="svc-detail-label">BEST FOR</span>
-      <h3>Is this right for you?</h3>
-      <p>You're raising a round, entering a new market, or building a finance function from scratch. You need senior judgment and strategic ownership not just reporting. Kristina brings the analytical rigour and leadership presence to make finance a growth driver.</p>
-      <ul>
-        <li><i class="ti ti-building"></i>Scale-up, 30 - 200 employees</li>
-        <li><i class="ti ti-rocket"></i>Fundraising or rapid growth phase</li>
-        <li><i class="ti ti-users"></i>Building or restructuring finance team</li>
-        <li><i class="ti ti-adjustments"></i>Flexible days per week, built around you</li>
-      </ul>
-    </div>
-  </div>
-  <div class="how-block">
-    <div class="how-label"><i class="ti ti-user-check"></i> HOW IT WORKS</div>
-    <h2>Senior finance leadership, <em>built around your growth stage.</em></h2>
-    <p class="sub">Embedded, strategic, and hands-on — from day one.</p>
-    <div class="steps">
-      <div class="step">
-        <div class="step-header"><i class="ti ti-scan"></i><div class="step-meta"><span class="num">01</span><span class="slash">/</span><span class="step-lbl">ASSESS</span></div></div>
-        <h3>Finance & business review</h3>
-        <p>We start with a full picture — your financials, commercial drivers, team structure, and where the biggest leverage is for growth.</p>
-      </div>
-      <div class="step act">
-        <div class="step-header"><i class="ti ti-building"></i><div class="step-meta"><span class="num">02</span><span class="slash">/</span><span class="step-lbl">BUILD</span></div></div>
-        <h3>Structure & implement</h3>
-        <p>Kristina joins your leadership team, builds or restructures the finance function, implements AI where it creates leverage, and connects finance to commercial reality.</p>
-      </div>
-      <div class="step">
-        <div class="step-header"><i class="ti ti-rocket"></i><div class="step-meta"><span class="num">03</span><span class="slash">/</span><span class="step-lbl">LEAD</span></div></div>
-        <h3>Ongoing leadership</h3>
-        <p>Board reporting, investor relations, fundraising support, finance team steering, and the strategic finance partnership your business needs to keep growing.</p>
-      </div>
-    </div>
-    <div class="panel-cta">
-      <button class="btn-panel">GET IN TOUCH <i class="ti ti-arrow-right"></i></button>
-      <p>Let's talk about what your business needs right now.</p>
-    </div>
-  </div>
+<div style="margin: 16px 24px 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid #00291B">
+<div style="padding: 10px 8px 12px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">RevPAR</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 500; line-height: 1.1">€ 146</p></div>
+<div style="padding: 10px 8px 12px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">Occupancy</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 500; line-height: 1.1">78.4%</p></div>
+<div style="padding: 10px 0 12px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">GOP</p><p style="margin: 4px 0 0; font-size: 22px; font-weight: 500; line-height: 1.1">31.2%</p><p style="margin: 2px 0 0; font-size: 12px; color: #4A5A50">Budget 33.0%</p></div>
 </div>
 
-  
-<footer class="footer">
-  <div class="footer-left">
-    <span class="footer-logo">HOSCONO</span>
-    <span class="footer-sub">Insights</span>
-  </div>
-  <div class="footer-links">
-    <a href="#" class="footer-link"><i class="ti ti-map-pin"></i> Amsterdam</a>
-    <a href="contact.html" class="footer-link"><i class="ti ti-mail"></i> kristina@hoscono.com</a>
-    <a href="https://www.linkedin.com/in/kristina-van-den-berg-hutzler-50b53b76/" target="_blank" class="footer-link"><i class="ti ti-brand-linkedin"></i> LinkedIn</a>
-  </div>
+<div style="margin: 20px 24px 0; display: flex; flex-wrap: wrap; gap: 20px 28px">
+<div style="flex: 1 1 220px; min-width: 0; border-top: 3px solid #E8437A; padding-top: 12px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase"><span aria-hidden="true" style="width: 8px; height: 8px; background: #E8437A; display: inline-block"></span>Signal of the month</p>
+<p style="margin: 6px 0 0; font-size: 15px; font-weight: 500">Labour cost, % of revenue</p>
+<p style="margin: 0; font-size: 44px; font-weight: 500; line-height: 1.05; color: #E8437A">36.5%</p>
+<p style="margin: 0; font-size: 13px">Budget 34.0% · <strong style="font-weight: 600">+2.5 pts</strong></p>
+<p style="margin: 6px 0 0; font-size: 13px; color: #4A5A50">About € 20,300 more than the budget ratio would allow on this month's revenue.</p>
+</div>
+</div>
+
+
+<div style="margin: 18px 24px 0; padding: 14px 0; border-top: 1px solid #00291B; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="0.5" y="0.5" width="29" height="29" fill="#18412B"></rect><path d="M8.5 15.5l4.2 4.2 8.8-9.4" fill="none" stroke="#F3EEE4" stroke-width="2"></path></svg>
+<div>
+<p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #18412B">Reviewed &amp; approved</p>
+<p style="margin: 1px 0 0; font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 19px; line-height: 1.2">Kristina van den Berg-Hutzler</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 12px; color: #4A5A50">Signed off 14 November 2026</p>
+</div>
+
+<p style="margin: 0; padding: 10px 24px 14px; font-size: 11px; color: #4A5A50; border-top: 1px solid rgba(0,41,27,0.18)">Sample with fictional data. Management information, not an audit or assurance engagement.</p>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- INTRO STATEMENT -->
+<section style="border-top: 1px solid rgba(0,41,27,0.18)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 104px 32px; display: flex; flex-direction: column; gap: 32px">
+<p style="margin: 0; max-width: 1000px; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(30px, 3.4vw, 46px); line-height: 1.22">A hotel runs on rooms, plates and people. HOSCONO Insights brings the numbers behind all three together, so owners and GMs can see <em>what moved this month, and why</em>.</p>
+<a href="decision-engine.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 500; color: #18412B; text-underline-offset: 5px">how it works →</a>
+</div>
+</section>
+
+<!-- SCENARIO -->
+<section style="background: #00291B; color: #F3EEE4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: stretch; gap: 0 80px">
+<div style="flex: 1 1 420px; min-width: 0; min-height: 560px; position: relative">
+<img src="images/kitchen-pass.jpg" alt="Chef plating dishes at the pass of an open kitchen during dinner service" style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: 58% 50%; display: block">
+</div>
+<div style="flex: 1 1 480px; min-width: 0; padding: 104px 0; display: flex; flex-direction: column; gap: 22px; font-size: 19px; line-height: 1.6">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(243,238,228,0.78)">A familiar month</p>
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">GOP is down two points. <em>Nobody can say why.</em></h2>
+<p style="margin: 0">The GM suspects purchasing. The chef suspects rate. The owner asks about labour. Everyone has a theory, nobody has the number.</p>
+<p style="margin: 0">The accounts arrive weeks later and speak the language of ledgers, not of covers, room nights and shifts. By then, the next month has gone the same way.</p>
+<p style="margin: 0; padding-top: 22px; border-top: 1px solid rgba(243,238,228,0.25); font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 24px; line-height: 1.35">The answer was there all along. It was just sitting in four different systems.</p>
+</div>
+</div>
+</section>
+
+<!-- REPORT + QUESTIONS -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 56px 72px">
+<div style="flex: 1 1 440px; min-width: 0">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B">The monthly report</p>
+<h2 style="margin: 0 0 20px; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">The questions it answers, every month.</h2>
+<p style="margin: 0 0 36px; color: #4A5A50; font-size: 17px; max-width: 460px">Written in the language of the operation, with every answer traced back to the system it came from.</p>
+<ol style="list-style: none; margin: 0; padding: 0; border-top: 1px solid #00291B">
+<li style="display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">01</span><span style="font-size: 18px">How does RevPAR compare to budget and last year?</span></li>
+<li style="display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">02</span><span style="font-size: 18px">What is labour costing us, per department?</span></li>
+<li style="display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">03</span><span style="font-size: 18px">What is food cost per outlet, and which way is it moving?</span></li>
+<li style="display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">04</span><span style="font-size: 18px">Which channels bring the most profitable guests?</span></li>
+<li style="display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">05</span><span style="font-size: 18px">Where did GOP move this month, and why?</span></li>
+<li style="display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">06</span><span style="font-size: 18px">What does cash look like over the next 13 weeks?</span></li>
+<li style="display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">07</span><span style="font-size: 18px">Are we paying more for the same purchases than last quarter?</span></li>
+<li style="display: flex; gap: 20px; padding: 16px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span style="font-size: 14px; font-weight: 500; color: #18412B; padding-top: 3px">08</span><span style="font-size: 18px">Which one decision would move margin most?</span></li>
+</ol>
+</div>
+<div id="sample" style="flex: 1 1 520px; min-width: 0; max-width: 620px">
+<!-- Sample report component (fictional data). Reusable: same markup on Home, Decision Engine. -->
+<div style="width: 100%; box-sizing: border-box; background: #FBF8F1; border: 1px solid #00291B; font-family: 'DM Sans', system-ui, sans-serif; font-variant-numeric: tabular-nums; color: #00291B; font-size: 14px; line-height: 1.45; text-align: left">
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; padding: 14px 24px; background: #00291B; color: #F3EEE4">
+<div style="display: flex; align-items: baseline; gap: 6px">
+<span style="font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 17px; letter-spacing: 0.1em">HOSCONO</span>
+<span style="font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 17px">Insights</span>
+<span style="margin-left: 10px; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(243,238,228,0.8)">Monthly report</span>
+</div>
+<span style="font-size: 11px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; border: 1px solid #F3EEE4; padding: 3px 8px">Sample · fictional data</span>
+</div>
+
+<div style="padding: 22px 24px 0; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 6px 16px">
+<div>
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 28px; line-height: 1.1">Hotel Amstelkade</h2>
+<p style="margin: 4px 0 0; font-size: 13px; color: #4A5A50">Amsterdam · 120 rooms</p>
+</div>
+<p style="margin: 0; font-size: 13px; font-weight: 500">October 2026</p>
+</div>
+
+<div style="margin: 18px 24px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); border-top: 1px solid #00291B">
+<div style="padding: 12px 12px 14px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">Occupancy</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 500; line-height: 1.1">78.4%</p></div>
+<div style="padding: 12px 12px 14px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">ADR</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 500; line-height: 1.1">€ 186</p></div>
+<div style="padding: 12px 12px 14px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">RevPAR</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 500; line-height: 1.1">€ 146</p></div>
+<div style="padding: 12px 12px 14px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">Total revenue</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 500; line-height: 1.1">€ 812,000</p></div>
+<div style="padding: 12px 12px 14px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">GOP margin</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 500; line-height: 1.1">31.2%</p><p style="margin: 2px 0 0; font-size: 12px; color: #4A5A50">Budget 33.0%</p></div>
+<div style="padding: 12px 12px 14px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #4A5A50">Food cost</p><p style="margin: 4px 0 0; font-size: 26px; font-weight: 500; line-height: 1.1">29.8%</p><p style="margin: 2px 0 0; font-size: 12px; color: #4A5A50">of food revenue</p></div>
+</div>
+
+<div style="margin: 20px 24px 0; display: flex; flex-wrap: wrap; gap: 20px 28px">
+<div style="flex: 1 1 220px; min-width: 0; border-top: 3px solid #E8437A; padding-top: 12px; display: flex; flex-direction: column; gap: 4px">
+<p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase"><span aria-hidden="true" style="width: 8px; height: 8px; background: #E8437A; display: inline-block"></span>Signal of the month</p>
+<p style="margin: 6px 0 0; font-size: 15px; font-weight: 500">Labour cost, % of revenue</p>
+<p style="margin: 0; font-size: 44px; font-weight: 500; line-height: 1.05; color: #E8437A">36.5%</p>
+<p style="margin: 0; font-size: 13px">Budget 34.0% · <strong style="font-weight: 600">+2.5 pts</strong></p>
+<p style="margin: 6px 0 0; font-size: 13px; color: #4A5A50">About € 20,300 more than the budget ratio would allow on this month's revenue.</p>
+</div>
+<div style="flex: 1 1 240px; min-width: 0; border-top: 1px solid #00291B; padding-top: 12px">
+<p style="margin: 0 0 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Where GOP moved</p>
+<table style="width: 100%; border-collapse: collapse; font-size: 13px">
+<tbody>
+<tr><td style="padding: 7px 0; border-bottom: 1px solid rgba(0,41,27,0.18)">Budget GOP margin</td><td style="padding: 7px 0; border-bottom: 1px solid rgba(0,41,27,0.18); text-align: right; font-weight: 500">33.0%</td></tr>
+<tr><td style="padding: 7px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><span aria-hidden="true" style="width: 6px; height: 6px; background: #E8437A; display: inline-block; margin-right: 8px; vertical-align: middle"></span>Labour cost ratio</td><td style="padding: 7px 0; border-bottom: 1px solid rgba(0,41,27,0.18); text-align: right">−2.5 pts</td></tr>
+<tr><td style="padding: 7px 0; border-bottom: 1px solid rgba(0,41,27,0.18)">Other cost lines</td><td style="padding: 7px 0; border-bottom: 1px solid rgba(0,41,27,0.18); text-align: right">+0.7 pts</td></tr>
+<tr><td style="padding: 8px 0; border-bottom: 1px solid #00291B; font-weight: 600">Actual GOP margin</td><td style="padding: 8px 0; border-bottom: 1px solid #00291B; text-align: right; font-weight: 600">31.2%</td></tr>
+</tbody>
+</table>
+</div>
+</div>
+
+<div style="margin: 20px 24px 0; padding: 14px 16px; background: #F0EADD">
+<p style="margin: 0 0 4px; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #18412B">Reviewer's note</p>
+<p style="margin: 0; font-size: 13px; line-height: 1.5">Labour explains more than the full GOP gap: 2.5 points against a 1.8 point shortfall, partly offset by 0.7 points on other cost lines. Next step: a roster review per department with the GM before the November close.</p>
+</div>
+
+<div style="margin: 18px 24px 0; padding: 14px 0; border-top: 1px solid #00291B; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px">
+<div style="display: flex; align-items: center; gap: 12px">
+<svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="0.5" y="0.5" width="29" height="29" fill="#18412B"></rect><path d="M8.5 15.5l4.2 4.2 8.8-9.4" fill="none" stroke="#F3EEE4" stroke-width="2"></path></svg>
+<div>
+<p style="margin: 0; font-size: 11px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase; color: #18412B">Reviewed &amp; approved</p>
+<p style="margin: 1px 0 0; font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 19px; line-height: 1.2">Kristina van den Berg-Hutzler</p>
+</div>
+</div>
+<p style="margin: 0; font-size: 12px; color: #4A5A50">Signed off 14 November 2026</p>
+</div>
+
+<p style="margin: 0; padding: 10px 24px 14px; font-size: 11px; color: #4A5A50; border-top: 1px solid rgba(0,41,27,0.18)">Sample with fictional data. Management information, not an audit or assurance engagement.</p>
+
+</div>
+</div>
+</div>
+</section>
+
+<!-- TWO PERSPECTIVES -->
+<section style="background: #EAE3D5">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
+<h2 style="margin: 0 0 48px; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">One report, <em>two perspectives.</em></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 440px), 1fr)); gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 18px">
+<img src="images/restaurant-dining.jpg" alt="Candlelit hotel restaurant with set tables, leather chairs and a marble fireplace" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover">
+<p style="margin: 8px 0 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B">For operators and GMs</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.15">Steer the operation, month to month.</h3>
+<p style="margin: 0">See which department, outlet or channel moved the margin, early enough to change the next roster or the next order.</p>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
+<li style="padding-left: 22px; position: relative"><span aria-hidden="true" style="position: absolute; left: 0; top: 10px; width: 8px; height: 8px; background: #18412B"></span>Labour and food cost against budget, per department and outlet</li>
+<li style="padding-left: 22px; position: relative"><span aria-hidden="true" style="position: absolute; left: 0; top: 10px; width: 8px; height: 8px; background: #18412B"></span>Channel mix and rate, in margin rather than in volume</li>
+<li style="padding-left: 22px; position: relative"><span aria-hidden="true" style="position: absolute; left: 0; top: 10px; width: 8px; height: 8px; background: #18412B"></span>One clear signal and one next step, every month</li>
+</ul>
+</div>
+<div style="display: flex; flex-direction: column; gap: 18px">
+<img src="images/amsterdam-canal.jpg" alt="Historic Amsterdam canal houses in golden hour light, reflected in the water" style="display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 34%">
+<p style="margin: 8px 0 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B">For owners and investors</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 32px; line-height: 1.15">See how your asset performs.</h3>
+<p style="margin: 0">One signed off report on your hotel against budget and market, instead of a stack of exports from the operator.</p>
+<ul style="margin: 4px 0 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 10px; font-size: 16px">
+<li style="padding-left: 22px; position: relative"><span aria-hidden="true" style="position: absolute; left: 0; top: 10px; width: 8px; height: 8px; background: #18412B"></span>RevPAR, GOP and cash against budget and last year</li>
+<li style="padding-left: 22px; position: relative"><span aria-hidden="true" style="position: absolute; left: 0; top: 10px; width: 8px; height: 8px; background: #18412B"></span>Market comparison [BENCHMARK SOURCE TBD]</li>
+<li style="padding-left: 22px; position: relative"><span aria-hidden="true" style="position: absolute; left: 0; top: 10px; width: 8px; height: 8px; background: #18412B"></span>The right questions for your operator, before the board meeting</li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+
+<!-- LADDER -->
+<section style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px 40px; margin-bottom: 48px">
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">How we work together.</h2>
+<p style="margin: 0; max-width: 440px; color: #4A5A50; font-size: 16px">Three steps, each one standing on its own. Stop after any step, or continue to the next.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px">
+<div style="background: #18412B; color: #F3EEE4; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px"><p style="margin: 0; font-size: 14px; font-weight: 500">01</p><p style="margin: 0; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; border: 1px solid #F3EEE4; padding: 4px 10px">Start here</p></div>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1">The Scan</h3>
+<p style="margin: 0; flex-grow: 1; font-size: 16px">A fixed scope diagnostic of your numbers and systems: where margin leaks, and what to fix first.</p>
+<p style="margin: 0; padding-top: 16px; border-top: 1px solid rgba(243,238,228,0.3); font-size: 15px; font-weight: 500">[FIXED PRICE TBD] · [LEAD TIME TBD]</p>
+<a href="book-a-scan.html" style="display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 24px; background: #F3EEE4; color: #00291B; text-decoration: none; font-size: 15px; font-weight: 500">Book a Scan</a>
+</div>
+<div style="border: 1px solid rgba(0,41,27,0.18); padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 500; color: #18412B">02</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1">The Build</h3>
+<p style="margin: 0; flex-grow: 1; font-size: 16px">A project to fix what the Scan found: routines, systems and data flows in order, and routine work automated.</p>
+<p style="margin: 0; padding-top: 16px; border-top: 1px solid rgba(0,41,27,0.18); font-size: 15px; font-weight: 500">Scope and price per project [RANGE TBD]</p>
+<a href="scan.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 500; color: #18412B; text-underline-offset: 5px">how the Scan leads here →</a>
+</div>
+<div style="border: 1px solid rgba(0,41,27,0.18); padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 500; color: #18412B">03</p>
+<h3 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 30px; line-height: 1.1">The Decision Engine</h3>
+<p style="margin: 0; flex-grow: 1; font-size: 16px">The monthly curated report on those foundations. Every number connected, every report signed off before it reaches you.</p>
+<p style="margin: 0; padding-top: 16px; border-top: 1px solid rgba(0,41,27,0.18); font-size: 15px; font-weight: 500">From [PRICE TBD] per month</p>
+<a href="decision-engine.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 500; color: #18412B; text-underline-offset: 5px">about the Decision Engine →</a>
+</div>
+</div>
+<div style="margin-top: 24px; border: 1px solid rgba(0,41,27,0.18); padding: 24px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 40px">
+<p style="margin: 0; font-size: 16px"><span style="font-family: 'EB Garamond', Georgia, serif; font-size: 24px; margin-right: 12px">AI Training</span>For teams, alongside any step: inspiration and hands on practice. [PRICE TBD]</p>
+<a href="ai-training.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; font-weight: 500; color: #18412B; text-underline-offset: 5px">about AI training →</a>
+</div>
+<p style="margin: 24px 0 0; font-size: 15px; color: #4A5A50">Interim and advisory work on request.</p>
+</section>
+
+<!-- WHY KRISTINA -->
+<section style="border-top: 1px solid rgba(0,41,27,0.18)">
+<div style="max-width: 1240px; margin: 0 auto; padding: 112px 32px">
+<div style="display: flex; flex-wrap: wrap; align-items: flex-start; gap: 48px 80px">
+<img src="images/kristina-portrait.jpg" alt="Portrait of Kristina van den Berg-Hutzler, smiling, outdoors in evening light" style="display: block; flex: 0 1 420px; min-width: 260px; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 40%">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #18412B">Behind every report</p>
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(36px, 3.8vw, 52px); line-height: 1.08">Kristina van den Berg-Hutzler</h2>
+<p style="margin: 0; font-size: 19px">After a career in strategy and corporate finance, the last years have been spent more and more inside hotel projects. Kristina reads a P&amp;L the way a good GM reads the floor: looking for what moved, and why. Every report carries her name, because she reviews it herself before it reaches you.</p>
+<dl style="margin: 8px 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 0; border-top: 1px solid #00291B">
+<div style="padding: 18px 24px 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Strategy</dt><dd style="margin: 6px 0 0">Monitor Deloitte</dd></div>
+<div style="padding: 18px 24px 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Corporate finance</dt><dd style="margin: 6px 0 0">FrieslandCampina</dd></div>
+<div style="padding: 18px 24px 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Head of Finance</dt><dd style="margin: 6px 0 0">iDEAL, through an acquisition</dd></div>
+<div style="padding: 18px 24px 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Post acquisition</dt><dd style="margin: 6px 0 0">ULAC</dd></div>
+<div style="padding: 18px 24px 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Hospitality</dt><dd style="margin: 6px 0 0">Kasteel de Hooge Vuursche, Tera Adora, a holiday park with F&amp;B</dd></div>
+<div style="padding: 18px 24px 18px 0; border-bottom: 1px solid rgba(0,41,27,0.18)"><dt style="font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: #4A5A50">Languages</dt><dd style="margin: 6px 0 0">Nederlands · Deutsch · English</dd></div>
+</dl>
+<p style="margin: 0; font-size: 15px; color: #4A5A50">HOSCONO Insights is not an accountancy or audit firm. It works alongside yours, on the numbers you already have.</p>
+<a href="about.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 500; color: #18412B; text-underline-offset: 5px">more about Kristina →</a>
+</div>
+</div>
+<div style="margin-top: 80px; padding-top: 32px; border-top: 1px solid rgba(0,41,27,0.18)">
+<p style="margin: 0 0 20px; font-size: 13px; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; color: #4A5A50">Clients and assignments</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px">
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Kasteel de Hooge Vuursche</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">ULAC</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Deeploy</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Conway</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Tera Adora</div>
+<div style="min-height: 72px; border: 1px solid rgba(0,41,27,0.18); display: flex; align-items: center; justify-content: center; padding: 8px 12px; text-align: center; font-family: 'EB Garamond', Georgia, serif; font-size: 19px">Feelou</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- TEASER -->
+<section style="border-top: 1px solid #00291B; border-bottom: 1px solid #00291B">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px">
+<p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-size: 30px; line-height: 1.2"><em>Not in hospitality?</em> AI training for SME teams and finance professionals.</p>
+<a href="ai-training.html" style="display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; font-weight: 500; color: #18412B; text-underline-offset: 5px">explore AI training →</a>
+</div>
+</section>
+
+<!-- CLOSING CTA -->
+<section style="background: #18412B; color: #F3EEE4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 0 32px; display: flex; flex-wrap: wrap; align-items: stretch; gap: 0 80px">
+<div style="flex: 1 1 480px; min-width: 0; padding: 112px 0; display: flex; flex-direction: column; align-items: flex-start; gap: 28px">
+<h2 style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-weight: 400; font-size: clamp(48px, 6vw, 84px); line-height: 1">Start with <em>a Scan.</em></h2>
+<p style="margin: 0; max-width: 520px; font-size: 20px">A fixed scope look at where your margin goes and what can be automated. The findings are yours to keep, whatever comes next.</p>
+<p style="margin: 0; font-size: 15px; color: rgba(243,238,228,0.8)">[FIXED PRICE TBD] · [LEAD TIME TBD]</p>
+<a href="book-a-scan.html" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 32px; background: #F3EEE4; color: #00291B; text-decoration: none; font-size: 16px; font-weight: 500">Book a Scan</a>
+</div>
+<div role="img" aria-label="Photo placeholder: breakfast room set for the morning" style="flex: 1 1 380px; min-width: 0; min-height: 420px; background: #2E5A40; display: flex; align-items: flex-end; padding: 28px; box-sizing: border-box">
+<p style="margin: 0; font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 17px; line-height: 1.3"><span style="font-family: 'DM Sans', sans-serif; font-style: normal; font-size: 11px; font-weight: 600; letter-spacing: 0.14em; display: block; margin-bottom: 4px">[PHOTO TBD]</span>A breakfast room set for the morning.</p>
+</div>
+</div>
+</section>
+
+<footer style="background: #00291B; color: #F3EEE4">
+<div style="max-width: 1240px; margin: 0 auto; padding: 48px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px 40px; font-size: 15px">
+<div style="display: flex; align-items: baseline; gap: 7px">
+<span style="font-family: 'EB Garamond', Georgia, serif; font-weight: 500; font-size: 22px; letter-spacing: 0.1em">HOSCONO</span>
+<span style="font-family: 'EB Garamond', Georgia, serif; font-style: italic; font-size: 21px">Insights</span>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px">
+<span>Amsterdam</span>
+<a href="mailto:kristina@hoscono.com" style="color: #F3EEE4; display: inline-flex; align-items: center; min-height: 44px">kristina@hoscono.com</a>
+<a href="https://www.linkedin.com/in/kristina-van-den-berg-hutzler-50b53b76/" style="color: #F3EEE4; display: inline-flex; align-items: center; min-height: 44px">LinkedIn</a>
+</div>
+<p style="margin: 0; width: 100%; padding-top: 20px; border-top: 1px solid rgba(243,238,228,0.2); font-size: 13px; color: rgba(243,238,228,0.75)">© 2026 HOSCONO Insights · KvK [TBD] · Management reporting, advice and training. Not an audit or assurance service.</p>
+</div>
 </footer>
-</div>
 
-<script>
-(function(){
-  var openBtn=document.getElementById('hamburger-open');
-  var closeBtn=document.getElementById('hamburger-close');
-  var menu=document.getElementById('mobile-menu');
-  if(openBtn) openBtn.addEventListener('click',function(){menu.classList.add('open');});
-  if(closeBtn) closeBtn.addEventListener('click',function(){menu.classList.remove('open');});
-  if(menu) menu.querySelectorAll('a').forEach(function(link){
-    link.addEventListener('click',function(){menu.classList.remove('open');});
-  });
-})();
-(function(){
-  function switchTrack(track){
-  document.querySelectorAll('.callout-card').forEach(function(c){c.classList.remove('active');});
-  document.querySelectorAll('.detail-zone').forEach(function(z){z.classList.remove('visible');});
-  var card=document.querySelector('[data-track="'+track+'"]');
-  var zone=document.getElementById('zone-'+track);
-  var prompt=document.getElementById('select-prompt');
-  if(prompt) prompt.classList.add('hidden');
-  if(card) card.classList.add('active');
-  if(zone){zone.classList.add('visible');setTimeout(function(){zone.scrollIntoView({behavior:'smooth',block:'nearest'});},50);}
-}
-  document.querySelectorAll('.callout-card').forEach(function(card){
-    card.addEventListener('click',function(){switchTrack(this.getAttribute('data-track'));});
-  });
-})();
-</script>
 </div>
 </body>
 </html>

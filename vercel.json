@@ -1,3 +1,5 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/" }]
+  "redirects": [
+    { "source": "/contact.html", "destination": "/book-a-scan.html", "permanent": true }
+  ]
 }
