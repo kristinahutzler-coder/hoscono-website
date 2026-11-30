@@ -58,7 +58,7 @@ Do not replace this file with an uncropped version, and do not change the crop o
 - [ ] AI Training: `[DURATION TBD]`, `[GROUP SIZE TBD]`, `[NUMBER OF SESSIONS TBD]`, `[FOLLOW UP SESSION TBD]`.
 - [ ] Home: `[BENCHMARK SOURCE TBD]` (market comparison data source) and the breakfast photo in the closing section (`[PHOTO TBD]`).
 - [ ] About: holiday park card `[CLIENT NAME OR DESCRIPTION TBD]`.
-- [ ] Client names (About, Home) and revenue figures: confirm client permission.
+- [x] Client names (About, Home): client permission confirmed by Kristina (November 2026).
 - [ ] AI Act text on `ai-training.html` follows Article 4 as amended by the Digital Omnibus (2026). Check against the Official Journal before launch.
 - [ ] Add favicon, Open Graph tags and a privacy statement page (needed once the form collects personal data, GDPR).
 - [ ] Several atmosphere photos (lounge, kitchen, restaurant, AI training) look AI generated. Check their source and licence, and never present them as real clients.
