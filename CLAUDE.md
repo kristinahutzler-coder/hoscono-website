@@ -57,15 +57,16 @@ Do not replace this file with an uncropped version, and do not change the crop o
 - [x] Calendar link for "Book 30 minutes" on `book-a-scan.html`: Microsoft Bookings, 30 minute introductory call.
 - [x] KvK number in the footer of every page: 98432362.
 - [x] Prices (excl. VAT, based on a € 1,400 day rate): Scan from € 3,950; Build typically € 7,500 to € 17,500; Decision Engine from € 1,450 per month; inspiration session € 1,100; workshop half day € 2,250, full day € 3,750. Scan lead time: 3 to 4 weeks.
-- [ ] Decision Engine: `[SYSTEMS LIST TBD]` (which PMS, POS and accounting packages are supported).
+- [x] Decision Engine: no systems list on purpose (works flexibly with whatever PMS, POS and accounting the client runs).
 - [x] AI Training: kept general on purpose (no fixed duration, group size or session count on the site). Do not add these placeholders back.
 - [x] Home: market comparison kept general on purpose (no benchmark source named). Breakfast photo added (`images/breakfast-room.webp`, AI generated, see the photo note below).
-- [ ] About: holiday park card `[CLIENT NAME OR DESCRIPTION TBD]`.
+- [x] About: holiday park stays anonymous (no client permission). Do not add a name.
 - [x] Client names (About, Home): client permission confirmed by Kristina (November 2026).
 - [x] Email address stays kristina@hoscono.com for now (decision November 2026).
 - [ ] AI Act text on `ai-training.html` follows Article 4 as amended by the Digital Omnibus (2026). Check against the Official Journal before launch.
 - [x] Privacy statement: `privacy.html` (controller Hoscono B.V., KvK 98432362), linked in every footer and under the form. Update it when processors change.
-- [ ] Add favicon and Open Graph tags.
+- [x] Favicon: favicon.ico, favicon.svg, PNG sizes, apple-touch-icon and site.webmanifest in the root (final design: serif H with fuchsia triangle, November 2026).
+- [ ] Open Graph tags and share image for LinkedIn and WhatsApp previews.
 - [ ] Several atmosphere photos (lounge, kitchen, restaurant, AI training) look AI generated. Check their source and licence, and never present them as real clients.
 
 Find all placeholders with: `grep -n "TBD" *.html`

@@ -1,0 +1,11 @@
+{
+  "name": "HOSCONO Insights",
+  "short_name": "HOSCONO",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ],
+  "theme_color": "#18412B",
+  "background_color": "#F3EEE4",
+  "display": "browser"
+}
