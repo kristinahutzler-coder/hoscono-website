@@ -50,9 +50,9 @@ Do not replace this file with an uncropped version, and do not change the crop o
 
 ## Open items before launch
 
-- [ ] Form on `book-a-scan.html` has no backend. Connect it (Formspree, Netlify Forms or the host's form handler) and set `action`.
+- [x] Form on `book-a-scan.html` posts to Formspree (endpoint `maqkzloj`, same as the old site). Test one real submission after launch.
 - [ ] Calendar link for "Book 30 minutes" on `book-a-scan.html` (`[CALENDAR LINK TBD]`).
-- [ ] KvK number in the footer of every page (`KvK [TBD]`).
+- [x] KvK number in the footer of every page: 98432362.
 - [ ] Prices and lead times: `[FIXED PRICE TBD]`, `[LEAD TIME TBD]`, `[PRICE TBD]`, `[RANGE TBD]`, `[PRICING TIERS TBD]`.
 - [ ] Decision Engine: `[SYSTEMS LIST TBD]` (which PMS, POS and accounting packages are supported).
 - [ ] AI Training: `[DURATION TBD]`, `[GROUP SIZE TBD]`, `[NUMBER OF SESSIONS TBD]`, `[FOLLOW UP SESSION TBD]`.
