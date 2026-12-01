@@ -67,4 +67,4 @@ Do not replace this file with an uncropped version, and do not change the crop o
 - Favicon set in the root (serif H with fuchsia triangle).
 - [ ] AI Act text on `ai-in-finance.html` follows Article 4 as amended by the Digital Omnibus (2026). Check against the Official Journal before launch.
 - [ ] Open Graph tags and share image for LinkedIn and WhatsApp previews.
-- [ ] `images/ai-training-team.jpg` looks AI generated. Check its source and licence, and never present it as a real client.
+- [ ] `images/kristina-speaking.jpg` (AI in Finance hero) is an event photo. Confirm the photographer and the event allow use on this site.
