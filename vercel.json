@@ -1,5 +1,8 @@
 {
   "redirects": [
-    { "source": "/contact.html", "destination": "/book-a-scan.html", "permanent": true }
+    { "source": "/book-a-scan.html", "destination": "/contact.html", "permanent": true },
+    { "source": "/scan.html", "destination": "/ai-in-finance.html", "permanent": true },
+    { "source": "/ai-training.html", "destination": "/ai-in-finance.html#training", "permanent": true },
+    { "source": "/decision-engine.html", "destination": "/fractional-cfo.html", "permanent": true }
   ]
 }

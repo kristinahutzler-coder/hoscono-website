@@ -3,27 +3,31 @@
 Static website for HOSCONO Insights (Kristina van den Berg-Hutzler, Amsterdam).
 Plain HTML and CSS, no build step, no framework. Open `index.html` in a browser to view.
 
+Version 3 (December 2026): a site Kristina can send when people ask what she does.
+Focus: interim and fractional CFO, senior finance leadership, building finance teams, and AI readiness in finance
+(readiness scan, implementation, training). Hospitality services moved to Keston and are deliberately not on this site.
+The hospitality version (v2) is kept on branch `website-v2`.
+
 ## Structure
 
 | File | Page |
 |---|---|
-| `index.html` | Home (hero variant B: "Know where your margin goes. Every month.") |
-| `scan.html` | The Scan |
-| `decision-engine.html` | The Decision Engine |
-| `ai-training.html` | AI Training |
-| `about.html` | About Kristina |
-| `book-a-scan.html` | Book a Scan (replaces the old Contact page; there is no Contact item in the menu) |
+| `index.html` | Home: "Finance, data and AI, with a human core." Four ways to work together, track record |
+| `fractional-cfo.html` | Fractional and interim CFO, transition lead, team building, experience |
+| `ai-in-finance.html` | AI Readiness Scan, implementation and training (training formats and prices live here, `#training`) |
+| `about.html` | About Kristina: principles, career, assignments, beyond the numbers |
+| `contact.html` | Get in touch: form (Formspree), Bookings link, contact details |
 | `privacy.html` | Privacy statement (linked from every footer) |
+| `vercel.json` | Redirects from the v2 pages (book-a-scan, scan, ai-training, decision-engine) |
 | `fonts/` | Self-hosted DM Sans and EB Garamond (woff2). No Google Fonts requests. |
-| `css/site.css` | Brand tokens, base styles, focus states, phone tweaks |
-| `images/` | All photos, already cropped and compressed |
+| `css/site.css` | Brand tokens, base styles, focus states, phone tweaks, mobile menu |
+| `images/` | Portraits, family photo (see privacy rule), AI training photo |
 
-Menu on every page: The Decision Engine · The Scan · AI Training · About · [Book a Scan] button.
+Menu on every page: Fractional &amp; Interim CFO · AI in Finance · About · [Get in touch] button.
 On phones (max 760px) the links fold behind a Menu button (`.nav-toggle`, small script at the end of each page, styles in `css/site.css`). Without JavaScript the links stay visible.
-The header and footer are repeated in each file. If you change one, change all seven.
+The header and footer are repeated in each file. If you change one, change all six.
 
-Most styling is inline, exported 1:1 from the design canvas. When refactoring into classes, keep the
-look identical. Do not introduce a framework unless asked.
+Most styling is inline. When refactoring into classes, keep the look identical. Do not introduce a framework unless asked.
 
 ## Brand
 
@@ -39,11 +43,11 @@ look identical. Do not introduce a framework unless asked.
 
 - English copy. No dashes (em or en) as punctuation in the copy.
 - No first person ("I", "me", "my"). Kristina is referred to in the third person; the business as HOSCONO Insights.
-- No unsupported statistics (no "80% less", no "2 to 4 weeks").
-- Never claim to be an accountant or auditor. Keep the "not an audit or assurance engagement" lines.
-- The sample report uses fictional data for "Hotel Amstelkade" and must stay labelled as a sample.
-  Numbers are internally consistent (RevPAR = occupancy × ADR; GOP bridge 33.0 − 2.5 + 0.7 = 31.2). Keep them consistent if edited.
-- Placeholders are written as `[SOMETHING TBD]` so open decisions stay visible. Do not invent values for them.
+- No unsupported statistics.
+- Never claim to be an accountant or auditor. Keep the "not an accountancy or audit firm" lines.
+- The AI readiness snapshot on Home uses fictional data and must stay labelled as a sample.
+- No placeholders on the live pages. Leave details general rather than writing `[TBD]`.
+- No hospitality services offer on this site (they belong to Keston). Hospitality may appear as past experience only.
 
 ## Privacy rule (must follow)
 
@@ -51,22 +55,16 @@ look identical. Do not introduce a framework unless asked.
 The children may be visible as children, but **their faces must never be visible**.
 Do not replace this file with an uncropped version, and do not change the crop or aspect ratio to show more of the frame.
 
-## Open items before launch
+## Decisions and status
 
-- [x] Form on `book-a-scan.html` posts to Formspree (endpoint `maqkzloj`, same as the old site). Test one real submission after launch.
-- [x] Calendar link for "Book 30 minutes" on `book-a-scan.html`: Microsoft Bookings, 30 minute introductory call.
-- [x] KvK number in the footer of every page: 98432362.
-- [x] Prices (excl. VAT, based on a € 1,400 day rate): Scan from € 3,950; Build typically € 7,500 to € 17,500; Decision Engine from € 1,450 per month; inspiration session € 1,100; workshop half day € 2,250, full day € 3,750. Scan lead time: 3 to 4 weeks.
-- [x] Decision Engine: no systems list on purpose (works flexibly with whatever PMS, POS and accounting the client runs).
-- [x] AI Training: kept general on purpose (no fixed duration, group size or session count on the site). Do not add these placeholders back.
-- [x] Home: market comparison kept general on purpose (no benchmark source named). Breakfast photo added (`images/breakfast-room.webp`, AI generated, see the photo note below).
-- [x] About: holiday park stays anonymous (no client permission). Do not add a name.
-- [x] Client names (About, Home): client permission confirmed by Kristina (November 2026).
-- [x] Email address stays kristina@hoscono.com for now (decision November 2026).
-- [ ] AI Act text on `ai-training.html` follows Article 4 as amended by the Digital Omnibus (2026). Check against the Official Journal before launch.
-- [x] Privacy statement: `privacy.html` (controller Hoscono B.V., KvK 98432362), linked in every footer and under the form. Update it when processors change.
-- [x] Favicon: favicon.ico, favicon.svg, PNG sizes, apple-touch-icon and site.webmanifest in the root (final design: serif H with fuchsia triangle, November 2026).
+- Form on `contact.html` posts to Formspree (endpoint `maqkzloj`). Test one real submission after launch.
+- "Book 30 minutes" links to Microsoft Bookings (30 minute introductory call).
+- KvK 98432362 (Hoscono B.V.) in every footer and in the privacy statement.
+- Email stays kristina@hoscono.com.
+- Prices on the site: training only (inspiration session € 1,100; workshop half day € 2,250, full day € 3,750, excl. VAT; based on a € 1,400 day rate).
+  Readiness scan: "fixed scope and fixed price, agreed up front", no amount. CFO work: day rate or monthly retainer, no amount.
+- Client names: permission confirmed. The holiday park stays anonymous.
+- Favicon set in the root (serif H with fuchsia triangle).
+- [ ] AI Act text on `ai-in-finance.html` follows Article 4 as amended by the Digital Omnibus (2026). Check against the Official Journal before launch.
 - [ ] Open Graph tags and share image for LinkedIn and WhatsApp previews.
-- [ ] Several atmosphere photos (lounge, kitchen, restaurant, AI training) look AI generated. Check their source and licence, and never present them as real clients.
-
-Find all placeholders with: `grep -n "TBD" *.html`
+- [ ] `images/ai-training-team.jpg` looks AI generated. Check its source and licence, and never present it as a real client.
