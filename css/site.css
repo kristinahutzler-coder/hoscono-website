@@ -24,11 +24,9 @@ a:hover { color: var(--shadow-green); }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
   outline: 2px solid var(--fuchsia); outline-offset: 3px;
 }
-/* Phones: the hero report card stops overlapping the photo and stacks below it */
+/* Phones: smaller hero photo on Home, tighter side padding */
 @media (max-width: 700px) {
-  .hero-visual { padding-bottom: 0 !important; }
-  .hero-visual > img { margin-left: 0 !important; width: 100% !important; height: 380px !important; }
-  .hero-card { position: relative !important; width: 100% !important; margin-top: -60px; padding: 0 16px; }
+  .hero-photo { height: 420px !important; }
   [style*="max-width: 1240px"] { padding-left: 20px !important; padding-right: 20px !important; }
 }
 

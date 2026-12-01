@@ -1,6 +1,6 @@
 # HOSCONO Insights website: instructions for Claude Code
 
-Static website for HOSCONO Insights (Kristina van den Berg-Hutzler, Amsterdam).
+Static website for HOSCONO Insights (Kristina Hutzler, Amsterdam).
 Plain HTML and CSS, no build step, no framework. Open `index.html` in a browser to view.
 
 Version 3 (December 2026): a site Kristina can send when people ask what she does.
@@ -15,7 +15,7 @@ The hospitality version (v2) is kept on branch `website-v2`.
 | `index.html` | Home: "Finance, data and AI, with a human core." Four ways to work together, track record |
 | `fractional-cfo.html` | Fractional and interim CFO, transition lead, team building, experience |
 | `ai-in-finance.html` | AI Readiness Scan, implementation and training (training formats and prices live here, `#training`) |
-| `about.html` | About Kristina: principles, career, assignments, beyond the numbers |
+| `about.html` | About Kristina: the person behind the CFO (photo collage), principles, career, assignments |
 | `contact.html` | Get in touch: form (Formspree), Bookings link, contact details |
 | `privacy.html` | Privacy statement (linked from every footer) |
 | `vercel.json` | Redirects from the v2 pages (book-a-scan, scan, ai-training, decision-engine) |
@@ -45,7 +45,7 @@ Most styling is inline. When refactoring into classes, keep the look identical. 
 - No first person ("I", "me", "my"). Kristina is referred to in the third person; the business as HOSCONO Insights.
 - No unsupported statistics.
 - Never claim to be an accountant or auditor. Keep the "not an accountancy or audit firm" lines.
-- The AI readiness snapshot on Home uses fictional data and must stay labelled as a sample.
+- About opens with "The person behind the CFO": family photo behind, business portrait in front (`.about-collage`). The portrait may cover more of the family photo, never less.
 - No placeholders on the live pages. Leave details general rather than writing `[TBD]`.
 - No hospitality services offer on this site (they belong to Keston). Hospitality may appear as past experience only.
 
